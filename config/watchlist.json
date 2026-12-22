@@ -1,0 +1,21 @@
+{
+  "_nota": "Il file è pubblico: mettici solo tecnologie generiche, mai l'elenco dei sistemi di un datore di lavoro. Il confronto è a parole intere su produttore + prodotto.",
+  "prodotti": [
+    { "nome": "Splunk", "termini": ["splunk"] },
+    { "nome": "Elastic", "termini": ["elasticsearch", "kibana", "logstash", "elastic"] },
+    { "nome": "Fortinet", "termini": ["fortinet"] },
+    { "nome": "Cisco", "termini": ["cisco"] },
+    { "nome": "Palo Alto Networks", "termini": ["palo alto networks", "pan-os"] },
+    { "nome": "F5", "termini": ["f5", "big-ip"] },
+    { "nome": "VMware", "termini": ["vmware"] },
+    { "nome": "Citrix", "termini": ["citrix", "netscaler"] },
+    { "nome": "Ivanti", "termini": ["ivanti"] },
+    { "nome": "Veeam", "termini": ["veeam"] },
+    { "nome": "Windows Server", "termini": ["windows server"] },
+    { "nome": "Microsoft Exchange", "termini": ["exchange server"] },
+    { "nome": "SharePoint", "termini": ["sharepoint"] },
+    { "nome": "Docker", "termini": ["docker"] },
+    { "nome": "Kubernetes", "termini": ["kubernetes"] },
+    { "nome": "Keycloak", "termini": ["keycloak"] }
+  ]
+}

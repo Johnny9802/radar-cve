@@ -1,0 +1,12 @@
+{
+  "fuso_orario": "Europe/Rome",
+  "giorni_finestra": 14,
+  "giorni_notizie": 10,
+  "soglie": {
+    "epss_alto": 0.10,
+    "salita_epss": 0.03,
+    "cvss_poc": 9.0,
+    "cvss_watchlist": 8.0,
+    "fonti_notizie": 2
+  }
+}

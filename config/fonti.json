@@ -1,0 +1,15 @@
+{
+  "notizie": [
+    { "nome": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/", "lingua": "en" },
+    { "nome": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews", "lingua": "en" },
+    { "nome": "SecurityWeek", "url": "https://www.securityweek.com/feed/", "lingua": "en" },
+    { "nome": "Dark Reading", "url": "https://www.darkreading.com/rss.xml", "lingua": "en" },
+    { "nome": "The Record", "url": "https://therecord.media/feed", "lingua": "en" },
+    { "nome": "Krebs on Security", "url": "https://krebsonsecurity.com/feed/", "lingua": "en" },
+    { "nome": "SANS ISC", "url": "https://isc.sans.edu/rssfeed.xml", "lingua": "en" },
+    { "nome": "Cisco Talos", "url": "https://blog.talosintelligence.com/rss/", "lingua": "en" },
+    { "nome": "Industrial Cyber", "url": "https://industrialcyber.co/feed/", "lingua": "en" },
+    { "nome": "Cybersecurity360", "url": "https://www.cybersecurity360.it/feed/", "lingua": "it" },
+    { "nome": "Red Hot Cyber", "url": "https://www.redhotcyber.com/feed/gn", "lingua": "it" }
+  ]
+}

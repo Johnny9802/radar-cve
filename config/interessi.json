@@ -1,0 +1,16 @@
+{
+  "_nota": "Ogni interesse diventa un filtro nella sezione Notizie. I termini si cercano nel titolo e nel sommario, dall'inizio della parola: 'exploit' trova anche 'exploited'. Se un termine ha maiuscole, il confronto le rispetta.",
+  "interessi": [
+    { "id": "vuln", "nome": "Vulnerabilità", "termini": ["cve-", "vulnerab", "zero-day", "0-day", "flaw", "exploit", "patch", "falla", "falle", "RCE"] },
+    { "id": "ransomware", "nome": "Ransomware", "termini": ["ransomware", "extortion", "estorsion", "lockbit", "akira"] },
+    { "id": "malware", "nome": "Malware", "termini": ["malware", "trojan", "infostealer", "stealer", "botnet", "backdoor", "rootkit", "spyware", "loader"] },
+    { "id": "breach", "nome": "Data breach", "termini": ["data breach", "breach", "data leak", "stolen data", "data stolen", "exposes personal", "exposed information", "violazione dei dati", "dati rubati", "furto di dati"] },
+    { "id": "identita", "nome": "Identità e phishing", "termini": ["phishing", "credential", "password", "MFA", "oauth", "single sign-on", "account takeover", "hijack accounts", "credenziali", "identity"] },
+    { "id": "cloud", "nome": "Cloud", "termini": ["cloud", "AWS", "azure", "google cloud", "kubernetes", "docker", "microsoft 365", "saas"] },
+    { "id": "ot", "nome": "OT e industria", "termini": ["scada", "PLC", "industrial", "critical infrastructure", "infrastrutture critiche", "operational technology", "ot cyber", "ot security", "ICS", "energy sector", "smart factory"] },
+    { "id": "supply", "nome": "Supply chain", "termini": ["supply chain", "supply-chain", "npm", "pypi", "open source", "github issues", "github actions", "malicious package", "vendor data"] },
+    { "id": "ai", "nome": "AI", "termini": ["AI", "IA", "LLM", "openai", "chatgpt", "claude", "copilot", "agentic", "intelligenza artificiale", "artificial intelligence"] },
+    { "id": "compliance", "nome": "Compliance", "termini": ["nis2", "gdpr", "DORA", "ai act", "cyber resilience act", "compliance", "regulation", "normativ", "enisa", "ACN", "garante", "decreto", "manovra"] },
+    { "id": "spazio", "nome": "Spazio e difesa", "termini": ["satellite", "aerospace", "aerospaz", "spacecraft", "defense contractor", "defence", "difesa nazionale", "military"] }
+  ]
+}
