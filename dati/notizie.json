@@ -59,9 +59,7 @@
 "finanza"
 ],
 "paesi": [],
-"tecnologie": [
-"dell"
-]
+"tecnologie": []
 },
 {
 "titolo": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -130,9 +128,7 @@
 "paesi": [
 "it"
 ],
-"tecnologie": [
-"dell"
-]
+"tecnologie": []
 },
 {
 "titolo": "Attacco ad A2A a Natale: chiariamo le conseguenze",
@@ -148,9 +144,7 @@
 "finanza"
 ],
 "paesi": [],
-"tecnologie": [
-"dell"
-]
+"tecnologie": []
 },
 {
 "titolo": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -696,9 +690,7 @@
 "interessi": [],
 "settori": [],
 "paesi": [],
-"tecnologie": [
-"dell"
-]
+"tecnologie": []
 },
 {
 "titolo": "Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché",
@@ -713,9 +705,7 @@
 ],
 "settori": [],
 "paesi": [],
-"tecnologie": [
-"dell"
-]
+"tecnologie": []
 },
 {
 "titolo": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
@@ -1124,8 +1114,7 @@
 "settori": [],
 "paesi": [],
 "tecnologie": [
-"windows",
-"dell"
+"windows"
 ]
 },
 {
@@ -1452,9 +1441,7 @@
 ],
 "settori": [],
 "paesi": [],
-"tecnologie": [
-"dell"
-]
+"tecnologie": []
 },
 {
 "titolo": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
