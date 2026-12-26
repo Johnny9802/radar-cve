@@ -7,7 +7,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from . import cve, notizie
-from .priorita import cerca_watchlist, classifica
+from .priorita import cerca_tecnologie, cerca_watchlist, classifica
 
 QUI = Path(__file__).resolve().parent.parent
 USCITA = QUI / "sito" / "dati"
@@ -53,11 +53,11 @@ def principale():
     kev = fonte("CISA KEV", cve.kev, {})
     g_epss, epss, epss_ieri = fonte("EPSS", lambda: cve.epss(adesso), (None, {}, {}))
 
-    interessi = leggi(QUI / "config/interessi.json")["interessi"]
+    filtri = {f: leggi(QUI / f"config/{f}.json")[f] for f in notizie.FILTRI}
     cfg_fonti = leggi(QUI / "config/fonti.json")
-    nuovi, stato_feed = notizie.scarica_feed(cfg_fonti["notizie"], interessi, cfg_fonti["escludi"])
+    nuovi, stato_feed = notizie.scarica_feed(cfg_fonti["notizie"], filtri, cfg_fonti["escludi"])
     stato += stato_feed
-    articoli = notizie.unisci(leggi(QUI / "dati/notizie.json", []), nuovi, adesso, cfg["giorni_notizie"])
+    articoli = notizie.unisci(leggi(QUI / "dati/notizie.json", []), nuovi, adesso, cfg["giorni_notizie"], filtri)
     storie = notizie.storie(articoli)
     citati = {}
     for a in articoli:
@@ -69,10 +69,13 @@ def principale():
 
     settimana = str(oggi - timedelta(days=7))
 
+    tecnologie_di = cerca_tecnologie(filtri["tecnologie"])
+
     def completa(c):
         k = kev.get(c["id"])
         c["epss"], c["epss_prima"] = epss.get(c["id"]), epss_ieri.get(c["id"])
         c["kev"] = {"dal": k["dateAdded"], "recente": k["dateAdded"] >= settimana, "ransomware": k["knownRansomwareCampaignUse"] == "Known"} if k else None
+        c["tecnologie"] = tecnologie_di(c)
         c["watchlist"] = nella_watchlist(c)
         c["fonti"] = len(citati.get(c["id"], ()))
         c["giorno"] = str(quando(c["data"]).astimezone(fuso).date())
@@ -120,7 +123,7 @@ def principale():
         if c["dal"] < settimana:
             continue
         v = {k: c[k] for k in ("id", "titolo", "descrizione", "produttore", "prodotto", "voto", "gravita", "epss",
-                               "epss_prima", "watchlist", "motivi", "giorno", "dal")}
+                               "epss_prima", "watchlist", "motivi", "giorno", "dal", "tecnologie")}
         v["recente"] = c["dal"] >= ieri
         if c["id"] in kev:
             v["titolo"] = kev[c["id"]]["vulnerabilityName"] or v["titolo"]
@@ -156,12 +159,17 @@ def principale():
         "agisci": scelti["agisci"], "occhio": scelti["occhio"],
         "andamento": [[g, v, per_kev.get(g, 0)] for g, v in list(storico.items())[-90:]],
         "produttori": [[n, [v[l] for l in LIVELLI]] for n, v in primi],
-        "interessi": [{"id": i["id"], "nome": i["nome"]} for i in interessi],
+        "filtri": {f: [[i["id"], i["nome"]] for i in v] for f, v in filtri.items()},
+        "tecnologie": Counter(t for c in fin.values() for t in c["tecnologie"]),
+        "kev_finestra": [[k["dateAdded"], tecnologie_di({
+            "produttore": k["vendorProject"], "prodotto": k["product"], "titolo": k["vulnerabilityName"],
+            "descrizione": k["shortDescription"]})] for k in kev.values()
+            if k["dateAdded"] > str(oggi - timedelta(days=giorni))],
         "storie": storie[:250], "fonti": stato,
     }, separators=(",", ":"))
     scrivi(USCITA / "archivio.json", [
         [c["id"], c["giorno"], c["voto"], LIVELLI.index(c["gravita"]), c["produttore"], c["prodotto"], c["titolo"],
-         None if c["epss"] is None else round(c["epss"], 4), 1 if c["kev"] else 0, 1 if c["watchlist"] else 0]
+         None if c["epss"] is None else round(c["epss"], 4), 1 if c["kev"] else 0, 1 if c["watchlist"] else 0, c["tecnologie"]]
         for c in sorted(fin.values(), key=lambda c: c["data"], reverse=True)], separators=(",", ":"))
 
     print(f"{len(ultime24)} nuovi in 24 ore; agisci {len(scelti['agisci'])} "

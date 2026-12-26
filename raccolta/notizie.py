@@ -63,20 +63,29 @@ def leggi_feed(dati, fonte):
     return fuori
 
 
-def interessi_di(t, interessi):
-    ok = []
-    for i in interessi:
-        for x in i["termini"]:
+def trova(t, voci, intere=False):
+    """Gli id delle voci di configurazione che compaiono nel testo."""
+    minuscolo, ok = t.lower(), []
+    for i in voci:
+        for x in i.get("notizie", i["termini"]):
             # Le sigle corte devono essere parole intere, i termini lunghi possono continuare.
-            fine = r"(?!\w)" if len(x) <= 4 and not x.endswith("-") else ""
+            fine = r"(?!\w)" if intere or len(x) <= 4 and not x.endswith("-") else ""
             # Con una maiuscola il termine va trovato identico: "AI" non deve scattare su "ai fondi".
-            if re.search(rf"(?<!\w){re.escape(x)}{fine}", t if x != x.lower() else t.lower()):
+            if re.search(rf"(?<!\w){re.escape(x)}{fine}", t if x != x.lower() else minuscolo):
                 ok.append(i["id"])
                 break
     return ok
 
 
-def scarica_feed(fonti, interessi, escludi=()):
+FILTRI = {"interessi": False, "settori": False, "paesi": True, "tecnologie": True}
+
+
+def etichetta(a, testo, voci):
+    for campo, intere in FILTRI.items():
+        a[campo] = trova(testo, voci[campo], intere)
+
+
+def scarica_feed(fonti, voci_filtri, escludi=()):
     def uno(f):
         try:
             return f, leggi_feed(scarica(f["url"], 8_000_000, 2, 25), f), None
@@ -88,13 +97,17 @@ def scarica_feed(fonti, interessi, escludi=()):
         for f, voci, errore in p.map(uno, fonti):
             voci = [v for v in voci if not any(x in v["titolo"].lower() for x in escludi)]
             for v in voci:
-                v["interessi"] = interessi_di(v.pop("_testo"), interessi)
+                etichetta(v, v.pop("_testo"), voci_filtri)
             articoli += voci
             stato.append({"nome": f["nome"], "ok": errore is None, "dettaglio": errore or f"{len(voci)} articoli"})
     return articoli, stato
 
 
-def unisci(vecchi, nuovi, adesso, giorni):
+def unisci(vecchi, nuovi, adesso, giorni, voci_filtri):
+    for a in vecchi:
+        # Raccolti prima che esistesse un filtro: resta solo il titolo per classificarli.
+        if any(c not in a for c in FILTRI):
+            etichetta(a, a["titolo"], voci_filtri)
     per_link = {a["link"]: a for a in vecchi}
     per_link.update({a["link"]: a for a in nuovi})
     minimo = (adesso - timedelta(days=giorni)).isoformat()
@@ -147,7 +160,7 @@ def storie(articoli):
         fuori.append({
             "titolo": g[0]["titolo"], "link": g[0]["link"], "prima": g[0]["data"], "ultima": g[-1]["data"],
             "fonti": len({a["fonte"] for a in g}),
-            "interessi": sorted({i for a in g for i in a["interessi"]}),
+            **{f: sorted({i for a in g for i in a.get(f, ())}) for f in FILTRI},
             "cve": sorted({c for a in g for c in a["cve"]})[:12],
             "articoli": [{k: a[k] for k in ("titolo", "link", "fonte", "data")} for a in reversed(g)],
         })

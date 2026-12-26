@@ -1,0 +1,16 @@
+{
+  "_nota": "Il settore di cui parla la notizia. Stesse regole di interessi.json.",
+  "settori": [
+    {"id": "pa", "nome": "Pubblica amministrazione", "termini": ["government", "governo", "governativ", "federal agenc", "ministry", "minister", "pubblica amministrazione", "enti pubblici", "municipal", "city of", "county", "comune di", "state agenc", "parliament", "parlamento", "agenzia delle entrate", "public sector"]},
+    {"id": "spazio", "nome": "Spazio", "termini": ["satellit", "spacecraft", "space agency", "space sector", "space systems", "NASA", "ESA", "SpaceX", "Starlink", "aerospace", "aerospaz", "agenzia spaziale"]},
+    {"id": "difesa", "nome": "Difesa", "termini": ["military", "militar", "defense contractor", "defense firm", "defense sector", "defense industr", "defense department", "department of defense", "ministry of defence", "aerospace and defense", "Pentagon", "army", "navy", "air force", "NATO", "ministero della difesa", "settore difesa", "industria della difesa", "difesa nazionale"]},
+    {"id": "sanita", "nome": "Sanità", "termini": ["hospital", "healthcare", "health care", "medical", "patients", "ospedal", "sanità", "sanitari", "pharma"]},
+    {"id": "finanza", "nome": "Finanza", "termini": ["bank", "banks", "banking", "banca", "banche", "bancari", "financial institution", "financial services", "financial sector", "settore finanziario", "fintech", "insurance", "assicura", "crypto exchange", "cryptocurrency", "coinbase", "nexi", "payment card", "credit card"]},
+    {"id": "energia", "nome": "Energia e acqua", "termini": ["energy compan", "energy sector", "power grid", "electricity", "oil and gas", "utilities", "energia", "energetic", "nuclear", "water sector", "water system", "water utilit"]},
+    {"id": "telco", "nome": "Telecomunicazioni", "termini": ["telecom", "mobile operator", "mobile carrier", "ISP", "5G", "internet provider"]},
+    {"id": "trasporti", "nome": "Trasporti", "termini": ["airline", "airport", "aviation", "railway", "maritime", "shipping compan", "automotive", "carmaker", "logistics", "aeroport", "ferrovi", "trasporti"]},
+    {"id": "manifattura", "nome": "Manifattura", "termini": ["manufactur", "manifattur", "factory", "factories", "fabbric"]},
+    {"id": "istruzione", "nome": "Scuola e università", "termini": ["universit", "school", "college", "students", "scuol", "education sector"]},
+    {"id": "commercio", "nome": "Commercio", "termini": ["retail", "e-commerce", "shoppers", "supermarket", "online store", "negozi"]}
+  ]
+}

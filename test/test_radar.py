@@ -2,7 +2,7 @@ import unittest
 from datetime import datetime, timedelta, timezone
 
 from raccolta import cve, notizie
-from raccolta.priorita import cerca_watchlist, classifica
+from raccolta.priorita import cerca_tecnologie, cerca_watchlist, classifica
 
 S = {"epss_alto": .1, "salita_epss": .03, "cvss_poc": 9, "cvss_watchlist": 8, "fonti_notizie": 2}
 
@@ -92,8 +92,28 @@ class Notizie(unittest.TestCase):
 
     def test_interessi(self):
         i = [{"id": "ai", "termini": ["AI"]}, {"id": "ot", "termini": ["PLC"]}, {"id": "vuln", "termini": ["exploit", "cve-"]}]
-        self.assertEqual(notizie.interessi_di("Said: tagli ai fondi, exploited CVE-2026-1", i), ["vuln"])
-        self.assertEqual(notizie.interessi_di("AI agents and PLC", i), ["ai", "ot"])
+        self.assertEqual(notizie.trova("Said: tagli ai fondi, exploited CVE-2026-1", i), ["vuln"])
+        self.assertEqual(notizie.trova("AI agents and PLC", i), ["ai", "ot"])
+
+    def test_paesi_e_configurazione(self):
+        import json
+        from pathlib import Path
+        base = Path(__file__).resolve().parent.parent / "config"
+        v = {f: json.loads((base / f"{f}.json").read_text())[f] for f in notizie.FILTRI}
+        for voci in v.values():
+            self.assertEqual(len({x["id"] for x in voci}), len(voci))
+        p = lambda t: notizie.trova(t, v["paesi"], True)
+        self.assertEqual(p("Tell us about Indiana"), [])
+        self.assertEqual(p("U.S. and UK blame China’s hackers"), ["us", "uk", "cn"])
+        s = lambda t: notizie.trova(t, v["settori"])
+        self.assertEqual(s("Campaign Targets Aerospace and Defense Firms in US"), ["spazio", "difesa"])
+        self.assertEqual(s("Financially motivated group; build pipeline"), [])
+        f = cerca_tecnologie(v["tecnologie"])
+        c = lambda a, b, t="": f({"produttore": a, "prodotto": b, "titolo": t, "descrizione": ""})
+        self.assertEqual(c("Microsoft", "Windows 11 version 24H2"), ["windows"])
+        self.assertEqual(c("Zoom", "Client for Windows"), [])
+        self.assertEqual(c("Palo Alto Networks", "Cloud NGFW"), ["paloalto"])
+        self.assertEqual(c("Tizio", "Galleria", "Galleria plugin for WordPress"), ["wordpress"])
 
 
 if __name__ == "__main__":

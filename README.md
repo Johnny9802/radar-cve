@@ -33,7 +33,8 @@ I due elenchi mostrano solo ciò che si è mosso negli ultimi 7 giorni. Ogni voc
 ## Personalizzarlo
 
 - `config/watchlist.json`: i prodotti che ti interessano. **Il repository è pubblico**: solo tecnologie generiche, mai l'inventario di un datore di lavoro.
-- `config/interessi.json`: i filtri delle notizie e i termini che li attivano.
+- `config/tecnologie.json`: il filtro per prodotti (Windows, Palo Alto e altri), valido per CVE e notizie.
+- `config/interessi.json`, `config/settori.json`, `config/paesi.json`: i filtri delle notizie e i termini che li attivano. Il paese è quello citato, non per forza la vittima.
 - `config/fonti.json`: i feed RSS o Atom.
 - `config/impostazioni.json`: soglie e giorni conservati.
 

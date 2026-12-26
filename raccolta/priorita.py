@@ -12,6 +12,24 @@ def cerca_watchlist(prodotti):
     return cerca
 
 
+def cerca_tecnologie(voci):
+    regole = [(v["id"], re.compile("|".join(rf"(?<!\w){re.escape(t)}(?!\w)" for t in v["termini"]), re.I),
+               v.get("produttori"), v.get("nel_testo")) for v in voci]
+
+    def cerca(c):
+        chi = f'{c["produttore"]} {c["prodotto"]}'.strip()
+        testo, produttore = f'{chi} {c["titolo"]} {c["descrizione"]}', c["produttore"].lower()
+        fuori = []
+        for i, r, produttori, nel_testo in regole:
+            if produttori and not any(p in produttore for p in produttori) and produttore:
+                continue
+            # I CVE più vecchi spesso non indicano né produttore né prodotto: vale il titolo.
+            if r.search(testo if nel_testo else chi or c["titolo"]):
+                fuori.append(i)
+        return fuori
+    return cerca
+
+
 def percento(x):
     return f"{x * 100:.1f}".rstrip("0").rstrip(".").replace(".", ",") + "%"
 

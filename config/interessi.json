@@ -10,7 +10,6 @@
     { "id": "ot", "nome": "OT e industria", "termini": ["scada", "PLC", "industrial", "critical infrastructure", "infrastrutture critiche", "operational technology", "ot cyber", "ot security", "ICS", "energy sector", "smart factory"] },
     { "id": "supply", "nome": "Supply chain", "termini": ["supply chain", "supply-chain", "npm", "pypi", "open source", "github issues", "github actions", "malicious package", "vendor data"] },
     { "id": "ai", "nome": "AI", "termini": ["AI", "IA", "LLM", "openai", "chatgpt", "claude", "copilot", "agentic", "intelligenza artificiale", "artificial intelligence"] },
-    { "id": "compliance", "nome": "Compliance", "termini": ["nis2", "gdpr", "DORA", "Dora", "Banca d’Italia", "ai act", "cyber resilience act", "compliance", "regulation", "normativ", "enisa", "ACN", "garante", "decreto", "manovra"] },
-    { "id": "spazio", "nome": "Spazio e difesa", "termini": ["satellite", "Pentagon", "SpaceX", "aerospace", "aerospaz", "spacecraft", "defense contractor", "defence", "difesa nazionale", "military"] }
+    { "id": "compliance", "nome": "Compliance", "termini": ["nis2", "gdpr", "DORA", "Dora", "Banca d’Italia", "ai act", "cyber resilience act", "compliance", "regulation", "normativ", "enisa", "ACN", "garante", "decreto", "manovra"] }
   ]
 }

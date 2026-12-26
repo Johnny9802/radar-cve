@@ -75,3 +75,5 @@ td:first-child,td:nth-child(2){white-space:nowrap}td{overflow-wrap:anywhere}td:n
 .storia{grid-template-columns:minmax(0,1fr)}.produttori div{grid-template-columns:minmax(0,120px) minmax(0,1fr) 40px}
 .cve{grid-template-columns:minmax(0,1fr)}.cve .voti{grid-column:1;grid-row:auto;text-align:left}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.larga{flex:1 0 100%}.filtri-notizie{display:grid;gap:18px;margin-bottom:18px}.scelte .di-piu{border-style:dashed}
+@media(max-width:600px){.filtri fieldset,.filtri-notizie fieldset{flex:1 0 100%}.filtri .scelte,.filtri-notizie .scelte{flex-wrap:nowrap;overflow-x:auto;margin-inline:-18px;padding:3px 18px;scrollbar-width:none}.scelte button{flex:none}}
