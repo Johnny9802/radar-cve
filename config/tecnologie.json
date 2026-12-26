@@ -40,7 +40,7 @@
     {"id": "atlassian", "nome": "Atlassian", "termini": ["atlassian", "jira", "confluence"]},
     {"id": "servicenow", "nome": "ServiceNow", "termini": ["servicenow"]},
     {"id": "ibm", "nome": "IBM", "termini": ["ibm"]},
-    {"id": "dell", "nome": "Dell", "termini": ["dell"]},
+    {"id": "dell", "nome": "Dell", "termini": ["dell"], "notizie": ["Dell Technologies", "Dell EMC", "Dell PowerEdge", "Dell RecoverPoint", "Dell SupportAssist", "Dell laptops", "Dell warns", "Dell confirms", "Dell patches", "Dell fixes"]},
     {"id": "siemens", "nome": "Siemens", "termini": ["siemens", "simatic"]},
     {"id": "schneider", "nome": "Schneider Electric", "termini": ["schneider electric"]},
     {"id": "rockwell", "nome": "Rockwell", "termini": ["rockwell"]},

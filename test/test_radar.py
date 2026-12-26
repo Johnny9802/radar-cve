@@ -113,6 +113,7 @@ class Notizie(unittest.TestCase):
         self.assertEqual(c("Microsoft", "Windows 11 version 24H2"), ["windows"])
         self.assertEqual(c("Zoom", "Client for Windows"), [])
         self.assertEqual(c("Palo Alto Networks", "Cloud NGFW"), ["paloalto"])
+        self.assertEqual(notizie.trova("Dell'attacco e dell’azienda", v["tecnologie"], True), [])
         self.assertEqual(c("Tizio", "Galleria", "Galleria plugin for WordPress"), ["wordpress"])
 
 
