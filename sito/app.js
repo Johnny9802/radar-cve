@@ -1,5 +1,6 @@
 'use strict';
 {
+const VERSIONE = '__VERSIONE__';
 const $ = (id) => document.getElementById(id);
 // Titoli e descrizioni arrivano da fuori: entrano nella pagina solo come testo, mai come HTML.
 const el = (tag, attr = {}, ...figli) => {
@@ -227,6 +228,12 @@ $('altri').addEventListener('click', () => { aperti.archivio += 100; archivio();
 new IntersectionObserver((v, o) => { if (D && v.some((x) => x.isIntersecting)) { o.disconnect(); carica(); } }, { rootMargin: '300px' }).observe($('archivio'));
 
 const aggiorna = () => fetch('dati/oggi.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+  // Dopo una modifica al sito una scheda aperta o la cache possono avere file vecchi: si ricarica, una volta sola.
+  if (d.versione && (d.versione !== VERSIONE || document.documentElement.dataset.versione !== VERSIONE)) {
+    let gia = true;
+    try { gia = sessionStorage.getItem('radar-ricarica') === d.versione; sessionStorage.setItem('radar-ricarica', d.versione); } catch { /* senza memoria non si ricarica */ }
+    if (!gia) return location.reload();
+  }
   if (D && D.aggiornato === d.aggiornato) return;
   for (const f of ['interessi', 'settori', 'paesi', 'tecnologie']) st[f] = st[f].filter((i) => d.filtri[f].some((x) => x[0] === i));
   D = d; arch.righe = null; richiesta = undefined; apri();

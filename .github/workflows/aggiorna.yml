@@ -53,6 +53,9 @@ jobs:
           git pull --rebase
           git push
 
+      - name: Versione dei file
+        run: python3 -m raccolta.pubblica
+
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: sito
