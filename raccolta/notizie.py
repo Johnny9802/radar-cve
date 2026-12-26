@@ -48,7 +48,7 @@ def leggi_feed(dati, fonte):
         l = campi.get("link")
         link = ((l.text or l.get("href") or "") if l is not None else "").strip()
         quando = data(testo(next((campi[k] for k in ("pubDate", "published", "updated", "date") if k in campi), None)))
-        titolo = pulisci(testo(campi.get("title")), 220)
+        titolo = re.sub(r",? \(\w{3}, \w{3} \d+\w*\)$", "", pulisci(testo(campi.get("title")), 220))
         if not titolo or not quando or urlsplit(link).scheme not in ("http", "https"):
             continue
         corpo = testo(campi.get("description", campi.get("summary")))[:1500]
@@ -76,7 +76,7 @@ def interessi_di(t, interessi):
     return ok
 
 
-def scarica_feed(fonti, interessi):
+def scarica_feed(fonti, interessi, escludi=()):
     def uno(f):
         try:
             return f, leggi_feed(scarica(f["url"], 8_000_000, 2, 25), f), None
@@ -86,6 +86,7 @@ def scarica_feed(fonti, interessi):
     articoli, stato = [], []
     with ThreadPoolExecutor(6) as p:
         for f, voci, errore in p.map(uno, fonti):
+            voci = [v for v in voci if not any(x in v["titolo"].lower() for x in escludi)]
             for v in voci:
                 v["interessi"] = interessi_di(v.pop("_testo"), interessi)
             articoli += voci

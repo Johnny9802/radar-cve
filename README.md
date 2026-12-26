@@ -24,8 +24,8 @@ Le regole sono in `raccolta/priorita.py`, le soglie in `config/impostazioni.json
 
 | Livello | Quando |
 |---|---|
-| **Agisci** | È nel catalogo CISA KEV, oppure CISA segnala sfruttamento attivo, oppure è nella watchlist e ha EPSS di almeno il 10% o è critico (CVSS 9+) con exploit pubblico |
-| **Tieni d'occhio** | EPSS di almeno il 10%, EPSS salito di almeno 3 punti in un giorno, critico con exploit pubblico, CVSS 8+ su un prodotto della watchlist, o citato da almeno 2 testate |
+| **Agisci** | È entrato nel catalogo CISA KEV negli ultimi 7 giorni, oppure CISA segnala sfruttamento attivo, oppure è nella watchlist e ha EPSS di almeno il 10% o è critico (CVSS 9+) con exploit pubblico |
+| **Tieni d'occhio** | EPSS di almeno il 10%, EPSS salito di almeno 3 punti in un giorno, critico con exploit pubblico, CVSS 8+ su un prodotto della watchlist, o citato da almeno 2 testate. Anche i CVE già in KEV da tempo, se si muovono di nuovo |
 | **Archivio** | Tutto il resto: ricercabile, ma fuori dalla vista principale |
 
 I due elenchi mostrano solo ciò che si è mosso negli ultimi 7 giorni. Ogni voce riporta il motivo.

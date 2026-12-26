@@ -14,10 +14,12 @@ def voce(**k):
 
 class Priorita(unittest.TestCase):
     def test_livelli(self):
-        kev = {"dal": "2026-12-22", "ransomware": False}
+        kev = {"dal": "2026-12-22", "ransomware": False, "recente": True}
+        noto = {**kev, "dal": "2022-01-02", "recente": False}
         for atteso, c in [
             ("archivio", voce()), ("archivio", voce(voto=10)), ("archivio", voce(epss=None, epss_prima=None, voto=None)),
-            ("agisci", voce(kev=kev)), ("agisci", voce(sfruttamento="active")),
+            ("agisci", voce(kev=kev)), ("archivio", voce(kev=noto)),
+            ("occhio", voce(kev=noto, epss=.8, epss_prima=.2, watchlist="Citrix")), ("agisci", voce(sfruttamento="active")),
             ("occhio", voce(epss=.2, epss_prima=.2)), ("agisci", voce(epss=.2, epss_prima=.2, watchlist="Splunk")),
             ("occhio", voce(epss=.05, epss_prima=.01)), ("occhio", voce(sfruttamento="poc", voto=9.8)),
             ("agisci", voce(sfruttamento="poc", voto=9.8, watchlist="Splunk")),

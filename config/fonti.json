@@ -1,4 +1,5 @@
 {
+  "escludi": ["stormcast", "sconti fino", "sconto", "black friday", "% off"],
   "notizie": [
     { "nome": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/", "lingua": "en" },
     { "nome": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews", "lingua": "en" },

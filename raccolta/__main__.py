@@ -54,7 +54,8 @@ def principale():
     g_epss, epss, epss_ieri = fonte("EPSS", lambda: cve.epss(adesso), (None, {}, {}))
 
     interessi = leggi(QUI / "config/interessi.json")["interessi"]
-    nuovi, stato_feed = notizie.scarica_feed(leggi(QUI / "config/fonti.json")["notizie"], interessi)
+    cfg_fonti = leggi(QUI / "config/fonti.json")
+    nuovi, stato_feed = notizie.scarica_feed(cfg_fonti["notizie"], interessi, cfg_fonti["escludi"])
     stato += stato_feed
     articoli = notizie.unisci(leggi(QUI / "dati/notizie.json", []), nuovi, adesso, cfg["giorni_notizie"])
     storie = notizie.storie(articoli)
@@ -66,10 +67,12 @@ def principale():
 
     nella_watchlist = cerca_watchlist(leggi(QUI / "config/watchlist.json")["prodotti"])
 
+    settimana = str(oggi - timedelta(days=7))
+
     def completa(c):
         k = kev.get(c["id"])
         c["epss"], c["epss_prima"] = epss.get(c["id"]), epss_ieri.get(c["id"])
-        c["kev"] = {"dal": k["dateAdded"], "ransomware": k["knownRansomwareCampaignUse"] == "Known"} if k else None
+        c["kev"] = {"dal": k["dateAdded"], "recente": k["dateAdded"] >= settimana, "ransomware": k["knownRansomwareCampaignUse"] == "Known"} if k else None
         c["watchlist"] = nella_watchlist(c)
         c["fonti"] = len(citati.get(c["id"], ()))
         c["giorno"] = str(quando(c["data"]).astimezone(fuso).date())
@@ -80,7 +83,6 @@ def principale():
         completa(c)
 
     # CVE più vecchi della finestra che si sono mossi adesso.
-    settimana = str(oggi - timedelta(days=7))
     recenti_kev = {i for i, k in kev.items() if k["dateAdded"] >= settimana}
     saliti = sorted((i for i in epss if i in epss_ieri and epss[i] - epss_ieri[i] >= soglie["salita_epss"]),
                     key=lambda i: epss_ieri[i] - epss[i])[:40]
@@ -102,6 +104,8 @@ def principale():
         d = [c["giorno"]]
         if c["kev"]:
             d.append(c["kev"]["dal"])
+            if c["kev"]["recente"]:
+                return max(d)
         if c["id"] in saliti:
             d.append(g_epss)
         if c["id"] in chiacchierati:
