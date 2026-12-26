@@ -2348,22 +2348,5 @@
 ],
 "paesi": [],
 "tecnologie": []
-},
-{
-"titolo": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-"link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-"fonte": "Dark Reading",
-"lingua": "en",
-"data": "2026-12-16T20:38:20+00:00",
-"cve": [],
-"interessi": [
-"malware"
-],
-"settori": [],
-"paesi": [
-"ir",
-"il"
-],
-"tecnologie": []
 }
 ]
