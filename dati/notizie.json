@@ -1,5 +1,16 @@
 [
 {
+"titolo": "Orlando Health confirms AI-powered ARTEX cyberattack",
+"link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-26T16:49:38+00:00",
+"cve": [],
+"interessi": [
+"ai"
+]
+},
+{
 "titolo": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
 "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
 "fonte": "BleepingComputer",
