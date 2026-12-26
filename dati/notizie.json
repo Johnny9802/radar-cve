@@ -1,6 +1,6 @@
 [
 {
-"titolo": "Orlando Health confirms AI-powered ARTEX cyberattack",
+"titolo": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
 "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
 "fonte": "BleepingComputer",
 "lingua": "en",
@@ -8,7 +8,12 @@
 "cve": [],
 "interessi": [
 "ai"
-]
+],
+"settori": [
+"sanita"
+],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -19,7 +24,12 @@
 "cve": [],
 "interessi": [
 "vuln"
-]
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
@@ -28,7 +38,12 @@
 "lingua": "en",
 "data": "2026-12-26T14:31:40+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"linux"
+]
 },
 {
 "titolo": "Attacco informatico a Nexi: perché il furto dei CVV è rilevante",
@@ -39,6 +54,13 @@
 "cve": [],
 "interessi": [
 "breach"
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": [
+"dell"
 ]
 },
 {
@@ -50,7 +72,14 @@
 "cve": [],
 "interessi": [
 "breach"
-]
+],
+"settori": [
+"finanza"
+],
+"paesi": [
+"it"
+],
+"tecnologie": []
 },
 {
 "titolo": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
@@ -61,7 +90,15 @@
 "cve": [],
 "interessi": [
 "breach"
-]
+],
+"settori": [
+"finanza",
+"commercio"
+],
+"paesi": [
+"au"
+],
+"tecnologie": []
 },
 {
 "titolo": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -72,7 +109,10 @@
 "cve": [],
 "interessi": [
 "identita"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Dora, incidenti informatici: come segnalarli alla Banca d’Italia",
@@ -83,6 +123,15 @@
 "cve": [],
 "interessi": [
 "compliance"
+],
+"settori": [
+"finanza"
+],
+"paesi": [
+"it"
+],
+"tecnologie": [
+"dell"
 ]
 },
 {
@@ -94,6 +143,13 @@
 "cve": [],
 "interessi": [
 "identita"
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": [
+"dell"
 ]
 },
 {
@@ -103,7 +159,14 @@
 "lingua": "en",
 "data": "2026-12-25T18:28:52+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [
+"istruzione"
+],
+"paesi": [],
+"tecnologie": [
+"wordpress"
+]
 },
 {
 "titolo": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
@@ -114,7 +177,12 @@
 "cve": [],
 "interessi": [
 "vuln"
-]
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
@@ -126,6 +194,12 @@
 "interessi": [
 "vuln",
 "cloud"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"docker",
+"postgres"
 ]
 },
 {
@@ -137,6 +211,12 @@
 "cve": [],
 "interessi": [
 "malware"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"linux",
+"ubuntu"
 ]
 },
 {
@@ -149,6 +229,15 @@
 "interessi": [
 "vuln",
 "malware"
+],
+"settori": [],
+"paesi": [
+"cn",
+"pl"
+],
+"tecnologie": [
+"windows",
+"android"
 ]
 },
 {
@@ -158,7 +247,10 @@
 "lingua": "en",
 "data": "2026-12-25T10:15:10+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -170,6 +262,14 @@
 "interessi": [
 "malware",
 "identita"
+],
+"settori": [],
+"paesi": [
+"kp",
+"jp"
+],
+"tecnologie": [
+"chrome"
 ]
 },
 {
@@ -183,7 +283,10 @@
 "ransomware",
 "malware",
 "identita"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
@@ -194,6 +297,11 @@
 "cve": [],
 "interessi": [
 "vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"f5"
 ]
 },
 {
@@ -207,6 +315,11 @@
 ],
 "interessi": [
 "vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"apple"
 ]
 },
 {
@@ -216,7 +329,12 @@
 "lingua": "en",
 "data": "2026-12-25T06:09:38+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"linux"
+]
 },
 {
 "titolo": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
@@ -227,6 +345,12 @@
 "cve": [],
 "interessi": [
 "malware"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"linux",
+"ubuntu"
 ]
 },
 {
@@ -239,7 +363,15 @@
 "interessi": [
 "breach",
 "ai"
-]
+],
+"settori": [
+"pa",
+"sanita"
+],
+"paesi": [
+"sg"
+],
+"tecnologie": []
 },
 {
 "titolo": "In Giappone l’IA lavora al posto tuo. Se lavori tu, devi giustificarti!",
@@ -250,7 +382,12 @@
 "cve": [],
 "interessi": [
 "ai"
-]
+],
+"settori": [],
+"paesi": [
+"jp"
+],
+"tecnologie": []
 },
 {
 "titolo": "Anthropic rispolvera la Cybersecurity by Obscurity: quando l’AI gira nell’on-prem di qualcun altro (#declaude)",
@@ -261,7 +398,10 @@
 "cve": [],
 "interessi": [
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -273,7 +413,10 @@
 "interessi": [
 "vuln",
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Pentagon turns to private sector to bolster offensive cyber capabilities",
@@ -282,9 +425,14 @@
 "lingua": "en",
 "data": "2026-12-24T15:00:00+00:00",
 "cve": [],
-"interessi": [
-"spazio"
-]
+"interessi": [],
+"settori": [
+"difesa"
+],
+"paesi": [
+"us"
+],
+"tecnologie": []
 },
 {
 "titolo": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -293,7 +441,10 @@
 "lingua": "en",
 "data": "2026-12-24T14:30:00+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
@@ -304,7 +455,12 @@
 "cve": [],
 "interessi": [
 "malware"
-]
+],
+"settori": [],
+"paesi": [
+"us"
+],
+"tecnologie": []
 },
 {
 "titolo": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
@@ -316,7 +472,14 @@
 "interessi": [
 "malware",
 "ai"
-]
+],
+"settori": [
+"pa"
+],
+"paesi": [
+"au"
+],
+"tecnologie": []
 },
 {
 "titolo": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -328,7 +491,12 @@
 "interessi": [
 "breach",
 "cloud"
-]
+],
+"settori": [],
+"paesi": [
+"jp"
+],
+"tecnologie": []
 },
 {
 "titolo": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -341,7 +509,10 @@
 "vuln",
 "breach",
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -353,7 +524,10 @@
 "interessi": [
 "vuln",
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Digital Forensics, un risultato ripetibile non significa che sia corretto: ecco perché",
@@ -362,7 +536,10 @@
 "lingua": "it",
 "data": "2026-12-24T12:55:43+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
@@ -373,7 +550,10 @@
 "cve": [],
 "interessi": [
 "vuln"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Three Movable Type Vulnerabilities Exploited in Attacks",
@@ -384,7 +564,10 @@
 "cve": [],
 "interessi": [
 "vuln"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
@@ -397,7 +580,10 @@
 "vuln",
 "breach",
 "cloud"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Microsoft shares mitigations for unpatched Windows SMB flaw",
@@ -409,6 +595,11 @@
 "interessi": [
 "vuln",
 "identita"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"windows"
 ]
 },
 {
@@ -421,6 +612,11 @@
 "interessi": [
 "vuln",
 "identita"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"mongodb"
 ]
 },
 {
@@ -430,9 +626,17 @@
 "lingua": "en",
 "data": "2026-12-24T09:30:00+00:00",
 "cve": [],
-"interessi": [
-"spazio"
-]
+"interessi": [],
+"settori": [
+"pa",
+"spazio",
+"difesa"
+],
+"paesi": [
+"us",
+"ua"
+],
+"tecnologie": []
 },
 {
 "titolo": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -443,7 +647,10 @@
 "cve": [],
 "interessi": [
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
@@ -456,7 +663,12 @@
 ],
 "interessi": [
 "vuln"
-]
+],
+"settori": [],
+"paesi": [
+"eu"
+],
+"tecnologie": []
 },
 {
 "titolo": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
@@ -467,6 +679,11 @@
 "cve": [],
 "interessi": [
 "ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"paloalto"
 ]
 },
 {
@@ -476,7 +693,12 @@
 "lingua": "it",
 "data": "2026-12-24T08:52:35+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"dell"
+]
 },
 {
 "titolo": "Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché",
@@ -488,6 +710,11 @@
 "interessi": [
 "vuln",
 "ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"dell"
 ]
 },
 {
@@ -499,6 +726,11 @@
 "cve": [],
 "interessi": [
 "vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"windows"
 ]
 },
 {
@@ -512,7 +744,10 @@
 "vuln",
 "supply",
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "L’IA entra nelle camerette dei bambini, ma i nuovi giocattoli fanno paura",
@@ -523,7 +758,15 @@
 "cve": [],
 "interessi": [
 "ai"
-]
+],
+"settori": [
+"commercio"
+],
+"paesi": [
+"us",
+"cn"
+],
+"tecnologie": []
 },
 {
 "titolo": "L’intelligenza artificiale capisce l’umorismo meglio delle persone: ecco come ci riesce",
@@ -534,7 +777,10 @@
 "cve": [],
 "interessi": [
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
@@ -547,7 +793,12 @@
 ],
 "interessi": [
 "vuln"
-]
+],
+"settori": [],
+"paesi": [
+"us"
+],
+"tecnologie": []
 },
 {
 "titolo": "F5 Bets Agent Intent Will Become a Critical Security Control",
@@ -558,6 +809,11 @@
 "cve": [],
 "interessi": [
 "ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"f5"
 ]
 },
 {
@@ -569,7 +825,12 @@
 "cve": [],
 "interessi": [
 "compliance"
-]
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -580,7 +841,10 @@
 "cve": [],
 "interessi": [
 "breach"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Australian agencies pause online services over holidays to thwart hackers",
@@ -589,7 +853,14 @@
 "lingua": "en",
 "data": "2026-12-23T20:19:22+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [
+"pa"
+],
+"paesi": [
+"au"
+],
+"tecnologie": []
 },
 {
 "titolo": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
@@ -600,7 +871,10 @@
 "cve": [],
 "interessi": [
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
@@ -611,7 +885,14 @@
 "cve": [],
 "interessi": [
 "ransomware"
-]
+],
+"settori": [
+"pa"
+],
+"paesi": [
+"us"
+],
+"tecnologie": []
 },
 {
 "titolo": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
@@ -623,7 +904,10 @@
 "interessi": [
 "vuln",
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Healthcare Gets New AI-Focused Playbooks",
@@ -634,7 +918,12 @@
 "cve": [],
 "interessi": [
 "ai"
-]
+],
+"settori": [
+"sanita"
+],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "W3C resets all account passwords after hackers breach its systems",
@@ -646,7 +935,10 @@
 "interessi": [
 "breach",
 "identita"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
@@ -657,7 +949,12 @@
 "cve": [],
 "interessi": [
 "breach"
-]
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
@@ -669,6 +966,13 @@
 "interessi": [
 "malware",
 "identita"
+],
+"settori": [
+"commercio"
+],
+"paesi": [],
+"tecnologie": [
+"wordpress"
 ]
 },
 {
@@ -682,7 +986,10 @@
 "vuln",
 "supply",
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -695,7 +1002,12 @@
 "malware",
 "identita",
 "cloud"
-]
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Fidelity becomes latest UK investment platform to report data breach",
@@ -706,7 +1018,12 @@
 "cve": [],
 "interessi": [
 "breach"
-]
+],
+"settori": [],
+"paesi": [
+"uk"
+],
+"tecnologie": []
 },
 {
 "titolo": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
@@ -720,6 +1037,11 @@
 "interessi": [
 "vuln",
 "identita"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"mongodb"
 ]
 },
 {
@@ -731,7 +1053,10 @@
 "cve": [],
 "interessi": [
 "vuln"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
@@ -743,6 +1068,13 @@
 "interessi": [
 "malware",
 "ai"
+],
+"settori": [],
+"paesi": [
+"ru"
+],
+"tecnologie": [
+"windows"
 ]
 },
 {
@@ -755,6 +1087,14 @@
 "interessi": [
 "vuln",
 "ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"paloalto",
+"fortinet",
+"cisco",
+"f5"
 ]
 },
 {
@@ -764,7 +1104,12 @@
 "lingua": "it",
 "data": "2026-12-23T14:30:47+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [
+"eu"
+],
+"tecnologie": []
 },
 {
 "titolo": "IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS",
@@ -775,6 +1120,12 @@
 "cve": [],
 "interessi": [
 "vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"windows",
+"dell"
 ]
 },
 {
@@ -786,7 +1137,10 @@
 "cve": [],
 "interessi": [
 "breach"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
@@ -796,9 +1150,18 @@
 "data": "2026-12-23T13:49:52+00:00",
 "cve": [],
 "interessi": [
-"ai",
-"spazio"
-]
+"ai"
+],
+"settori": [
+"spazio",
+"difesa",
+"manifattura"
+],
+"paesi": [
+"eu",
+"us"
+],
+"tecnologie": []
 },
 {
 "titolo": "Agent Welfare: il nuovo dibattito sul benessere delle intelligenze artificiali",
@@ -807,7 +1170,10 @@
 "lingua": "it",
 "data": "2026-12-23T13:06:40+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
@@ -818,7 +1184,10 @@
 "cve": [],
 "interessi": [
 "vuln"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
@@ -829,6 +1198,11 @@
 "cve": [],
 "interessi": [
 "vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"linux"
 ]
 },
 {
@@ -841,7 +1215,10 @@
 "interessi": [
 "breach",
 "identita"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
@@ -852,7 +1229,10 @@
 "cve": [],
 "interessi": [
 "breach"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Why Helpdesk Verification Has to Work Both Ways",
@@ -861,7 +1241,10 @@
 "lingua": "en",
 "data": "2026-12-23T11:43:04+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
@@ -874,6 +1257,14 @@
 "vuln",
 "identita",
 "supply"
+],
+"settori": [],
+"paesi": [
+"tr",
+"ng"
+],
+"tecnologie": [
+"apple"
 ]
 },
 {
@@ -883,7 +1274,10 @@
 "lingua": "it",
 "data": "2026-12-23T11:00:00+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Financial services giant Voya discloses data breach affecting advisors",
@@ -894,7 +1288,12 @@
 "cve": [],
 "interessi": [
 "breach"
-]
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Decreto Cyber Resilience Act: responsabilità dei fabbricanti e multe",
@@ -905,7 +1304,15 @@
 "cve": [],
 "interessi": [
 "compliance"
-]
+],
+"settori": [
+"manifattura"
+],
+"paesi": [
+"it",
+"eu"
+],
+"tecnologie": []
 },
 {
 "titolo": "Dirty Wrap, una nuova falla Linux permette di diventare root e uscire dai container Docker",
@@ -919,6 +1326,12 @@
 "interessi": [
 "vuln",
 "cloud"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"linux",
+"docker"
 ]
 },
 {
@@ -931,6 +1344,11 @@
 "interessi": [
 "identita",
 "cloud"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"jenkins"
 ]
 },
 {
@@ -942,6 +1360,11 @@
 "cve": [],
 "interessi": [
 "vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"servicenow"
 ]
 },
 {
@@ -953,7 +1376,10 @@
 "cve": [],
 "interessi": [
 "breach"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Wireshark's Process Metadata Capture",
@@ -962,7 +1388,10 @@
 "lingua": "en",
 "data": "2026-12-23T08:24:03+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
@@ -971,7 +1400,10 @@
 "lingua": "en",
 "data": "2026-12-23T08:21:46+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
@@ -984,6 +1416,11 @@
 "breach",
 "identita",
 "cloud"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"ivanti"
 ]
 },
 {
@@ -995,7 +1432,13 @@
 "cve": [],
 "interessi": [
 "identita"
-]
+],
+"settori": [],
+"paesi": [
+"eu",
+"cn"
+],
+"tecnologie": []
 },
 {
 "titolo": "Quando l’intelligenza artificiale inventa le prove: il rischio che può cambiare il destino di un processo",
@@ -1006,6 +1449,11 @@
 "cve": [],
 "interessi": [
 "ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"dell"
 ]
 },
 {
@@ -1015,7 +1463,10 @@
 "lingua": "en",
 "data": "2026-12-23T02:00:02+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
@@ -1027,7 +1478,12 @@
 "interessi": [
 "ransomware",
 "breach"
-]
+],
+"settori": [],
+"paesi": [
+"fr"
+],
+"tecnologie": []
 },
 {
 "titolo": "Identity Security 2027: Four Predictions and Recommendations",
@@ -1039,7 +1495,10 @@
 "interessi": [
 "identita",
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
@@ -1050,7 +1509,10 @@
 "cve": [],
 "interessi": [
 "vuln"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
@@ -1063,7 +1525,10 @@
 "vuln",
 "breach",
 "identita"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
@@ -1075,6 +1540,12 @@
 "interessi": [
 "identita",
 "cloud"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"m365",
+"adobe"
 ]
 },
 {
@@ -1090,7 +1561,10 @@
 "cloud",
 "supply",
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
@@ -1101,7 +1575,10 @@
 "cve": [],
 "interessi": [
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
@@ -1113,7 +1590,10 @@
 "interessi": [
 "vuln",
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
@@ -1124,7 +1604,10 @@
 "cve": [],
 "interessi": [
 "vuln"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
@@ -1135,7 +1618,13 @@
 "cve": [],
 "interessi": [
 "ransomware"
-]
+],
+"settori": [],
+"paesi": [
+"us",
+"fr"
+],
+"tecnologie": []
 },
 {
 "titolo": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?",
@@ -1146,7 +1635,12 @@
 "cve": [],
 "interessi": [
 "cloud"
-]
+],
+"settori": [],
+"paesi": [
+"be"
+],
+"tecnologie": []
 },
 {
 "titolo": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -1159,6 +1653,11 @@
 ],
 "interessi": [
 "vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"apple"
 ]
 },
 {
@@ -1171,6 +1670,12 @@
 "interessi": [
 "identita",
 "ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"azure",
+"ivanti"
 ]
 },
 {
@@ -1180,7 +1685,10 @@
 "lingua": "en",
 "data": "2026-12-22T02:26:28+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
@@ -1189,7 +1697,10 @@
 "lingua": "en",
 "data": "2026-12-22T02:00:02+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "AI Auditors Are Training Up to Find Proof of Governance in Action",
@@ -1200,7 +1711,10 @@
 "cve": [],
 "interessi": [
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -1211,7 +1725,13 @@
 "cve": [],
 "interessi": [
 "ransomware"
-]
+],
+"settori": [],
+"paesi": [
+"fr",
+"nl"
+],
+"tecnologie": []
 },
 {
 "titolo": "1Password Breach Illustrates the Dangers of Fake Interviews",
@@ -1222,7 +1742,10 @@
 "cve": [],
 "interessi": [
 "breach"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
@@ -1233,7 +1756,12 @@
 "cve": [],
 "interessi": [
 "malware"
-]
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
@@ -1245,6 +1773,14 @@
 "interessi": [
 "identita",
 "cloud"
+],
+"settori": [],
+"paesi": [
+"uk"
+],
+"tecnologie": [
+"m365",
+"ivanti"
 ]
 },
 {
@@ -1254,7 +1790,12 @@
 "lingua": "en",
 "data": "2026-12-21T18:33:29+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [
+"nl"
+],
+"tecnologie": []
 },
 {
 "titolo": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
@@ -1265,6 +1806,11 @@
 "cve": [],
 "interessi": [
 "vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"android"
 ]
 },
 {
@@ -1277,7 +1823,12 @@
 "interessi": [
 "malware",
 "identita"
-]
+],
+"settori": [],
+"paesi": [
+"ru"
+],
+"tecnologie": []
 },
 {
 "titolo": "How SelectQuote Turned Compliance Into Better Access Control",
@@ -1288,7 +1839,12 @@
 "cve": [],
 "interessi": [
 "compliance"
-]
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
@@ -1302,6 +1858,11 @@
 "breach",
 "cloud",
 "ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"m365"
 ]
 },
 {
@@ -1311,7 +1872,12 @@
 "lingua": "en",
 "data": "2026-12-21T14:00:24+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [
+"us"
+],
+"tecnologie": []
 },
 {
 "titolo": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
@@ -1324,6 +1890,11 @@
 "malware",
 "supply",
 "ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"windows"
 ]
 },
 {
@@ -1333,7 +1904,10 @@
 "lingua": "en",
 "data": "2026-12-21T12:21:36+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary]",
@@ -1342,7 +1916,10 @@
 "lingua": "en",
 "data": "2026-12-21T12:07:47+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
@@ -1354,7 +1931,10 @@
 "interessi": [
 "identita",
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
@@ -1365,6 +1945,12 @@
 "cve": [],
 "interessi": [
 "malware"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"apple",
+"android"
 ]
 },
 {
@@ -1376,6 +1962,13 @@
 "cve": [],
 "interessi": [
 "ai"
+],
+"settori": [],
+"paesi": [
+"us"
+],
+"tecnologie": [
+"chrome"
 ]
 },
 {
@@ -1388,7 +1981,10 @@
 "interessi": [
 "vuln",
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
@@ -1399,7 +1995,10 @@
 "cve": [],
 "interessi": [
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Australia’s CI-ISAC raises critical infrastructure cyber threat level to High amid six-week attack wave",
@@ -1410,7 +2009,12 @@
 "cve": [],
 "interessi": [
 "ot"
-]
+],
+"settori": [],
+"paesi": [
+"au"
+],
+"tecnologie": []
 },
 {
 "titolo": "Dragos outlines four eras of OT cyber threats, as AI is lowering barriers for attackers raising critical infrastructure exposure",
@@ -1422,7 +2026,10 @@
 "interessi": [
 "ot",
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
@@ -1431,7 +2038,10 @@
 "lingua": "en",
 "data": "2026-12-21T02:05:17+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
@@ -1443,7 +2053,15 @@
 "interessi": [
 "ot",
 "ai"
-]
+],
+"settori": [
+"pa",
+"energia"
+],
+"paesi": [
+"pl"
+],
+"tecnologie": []
 },
 {
 "titolo": "How CISOs Are Compressing Post-Quantum Migration Plans",
@@ -1452,7 +2070,10 @@
 "lingua": "en",
 "data": "2026-12-18T20:11:56+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
@@ -1463,6 +2084,11 @@
 "cve": [],
 "interessi": [
 "vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"cisco"
 ]
 },
 {
@@ -1472,7 +2098,10 @@
 "lingua": "en",
 "data": "2026-12-18T15:00:00+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Amid Increasing Attacks, Small Businesses Need More Government Support",
@@ -1483,7 +2112,12 @@
 "cve": [],
 "interessi": [
 "supply"
-]
+],
+"settori": [
+"pa"
+],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks",
@@ -1496,7 +2130,10 @@
 "ot",
 "supply",
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Canada identifies AI-enabled cyber operations, foreign technology dependence, state-backed attacks as national security risks",
@@ -1508,7 +2145,12 @@
 "interessi": [
 "ot",
 "ai"
-]
+],
+"settori": [],
+"paesi": [
+"ca"
+],
+"tecnologie": []
 },
 {
 "titolo": "NIST proposes security overlays using SP 800-53 controls to address cybersecurity risks across super intelligence systems",
@@ -1519,7 +2161,12 @@
 "cve": [],
 "interessi": [
 "ot"
-]
+],
+"settori": [],
+"paesi": [
+"us"
+],
+"tecnologie": []
 },
 {
 "titolo": "InnovAKT joins ISASecure to support industrial organizations in implementing ISA/IEC 62443 standards",
@@ -1530,7 +2177,10 @@
 "cve": [],
 "interessi": [
 "ot"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Black Kite expands post-quantum readiness capabilities with new susceptibility index and assessment framework",
@@ -1541,7 +2191,10 @@
 "cve": [],
 "interessi": [
 "ot"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
@@ -1550,7 +2203,10 @@
 "lingua": "en",
 "data": "2026-12-18T03:05:10+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Proactive Leadership Communication as Part of Incident Management",
@@ -1561,7 +2217,10 @@
 "cve": [],
 "interessi": [
 "vuln"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
@@ -1570,7 +2229,10 @@
 "lingua": "en",
 "data": "2026-12-17T22:55:02+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
@@ -1581,7 +2243,12 @@
 "cve": [],
 "interessi": [
 "breach"
-]
+],
+"settori": [
+"sanita"
+],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "What We Missed: Chinese Code Found in Air Force's Platform One",
@@ -1593,7 +2260,14 @@
 "interessi": [
 "breach",
 "ai"
-]
+],
+"settori": [
+"difesa"
+],
+"paesi": [
+"cn"
+],
+"tecnologie": []
 },
 {
 "titolo": "Pour one out for our incident response friends",
@@ -1602,7 +2276,10 @@
 "lingua": "en",
 "data": "2026-12-17T19:00:00+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary]",
@@ -1613,7 +2290,10 @@
 "cve": [],
 "interessi": [
 "ai"
-]
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "DHS watchdog finds CISA deployed cybersecurity tools across federal agencies without required operational testing",
@@ -1624,7 +2304,14 @@
 "cve": [],
 "interessi": [
 "ot"
-]
+],
+"settori": [
+"pa"
+],
+"paesi": [
+"us"
+],
+"tecnologie": []
 },
 {
 "titolo": "RadNet finds three cybersecurity incidents affecting DeepHealth and eRAD systems, cites rise in AI-driven intrusion attempts",
@@ -1636,7 +2323,12 @@
 "interessi": [
 "ot",
 "ai"
-]
+],
+"settori": [],
+"paesi": [
+"us"
+],
+"tecnologie": []
 },
 {
 "titolo": "UAE, Saudi Institutions Targeted by Hackers for Hire",
@@ -1645,7 +2337,13 @@
 "lingua": "en",
 "data": "2026-12-17T06:00:00+00:00",
 "cve": [],
-"interessi": []
+"interessi": [],
+"settori": [],
+"paesi": [
+"sa",
+"ae"
+],
+"tecnologie": []
 },
 {
 "titolo": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
@@ -1657,7 +2355,12 @@
 "interessi": [
 "vuln",
 "ai"
-]
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
@@ -1668,6 +2371,12 @@
 "cve": [],
 "interessi": [
 "malware"
-]
+],
+"settori": [],
+"paesi": [
+"ir",
+"il"
+],
+"tecnologie": []
 }
 ]
