@@ -1,5 +1,41 @@
 [
 {
+"titolo": "Vodafone data breach exposes banking details of some UK customers",
+"link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-27T16:40:59+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [
+"finanza"
+],
+"paesi": [
+"uk"
+],
+"tecnologie": []
+},
+{
+"titolo": "Rogers warns of data breach impacting internet and TV customers",
+"link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-27T15:37:46+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [
+"telco"
+],
+"paesi": [
+"ca"
+],
+"tecnologie": []
+},
+{
 "titolo": "Wireshark 5.0.1 Released",
 "link": "https://isc.sans.edu/diary/rss/33656",
 "fonte": "SANS ISC",
@@ -2268,18 +2304,6 @@
 "paesi": [
 "cn"
 ],
-"tecnologie": []
-},
-{
-"titolo": "Pour one out for our incident response friends",
-"link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
-"fonte": "Cisco Talos",
-"lingua": "en",
-"data": "2026-12-17T19:00:00+00:00",
-"cve": [],
-"interessi": [],
-"settori": [],
-"paesi": [],
 "tecnologie": []
 }
 ]
