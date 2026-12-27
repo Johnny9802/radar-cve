@@ -1,5 +1,19 @@
 [
 {
+"titolo": "Wireshark 5.0.1 Released",
+"link": "https://isc.sans.edu/diary/rss/33656",
+"fonte": "SANS ISC",
+"lingua": "en",
+"data": "2026-12-27T09:37:43+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
 "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
 "fonte": "BleepingComputer",
@@ -2266,55 +2280,6 @@
 "interessi": [],
 "settori": [],
 "paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary]",
-"link": "https://isc.sans.edu/diary/rss/33596",
-"fonte": "SANS ISC",
-"lingua": "en",
-"data": "2026-12-17T11:41:08+00:00",
-"cve": [],
-"interessi": [
-"ai"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "DHS watchdog finds CISA deployed cybersecurity tools across federal agencies without required operational testing",
-"link": "https://industrialcyber.co/threats-attacks/dhs-watchdog-finds-cisa-deployed-cybersecurity-tools-across-federal-agencies-without-required-operational-testing/",
-"fonte": "Industrial Cyber",
-"lingua": "en",
-"data": "2026-12-17T09:13:17+00:00",
-"cve": [],
-"interessi": [
-"ot"
-],
-"settori": [
-"pa"
-],
-"paesi": [
-"us"
-],
-"tecnologie": []
-},
-{
-"titolo": "RadNet finds three cybersecurity incidents affecting DeepHealth and eRAD systems, cites rise in AI-driven intrusion attempts",
-"link": "https://industrialcyber.co/medical/radnet-finds-three-cybersecurity-incidents-affecting-deephealth-and-erad-systems-cites-rise-in-ai-driven-intrusion-attempts/",
-"fonte": "Industrial Cyber",
-"lingua": "en",
-"data": "2026-12-17T09:12:43+00:00",
-"cve": [],
-"interessi": [
-"ot",
-"ai"
-],
-"settori": [],
-"paesi": [
-"us"
-],
 "tecnologie": []
 }
 ]
