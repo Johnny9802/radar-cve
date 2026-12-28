@@ -1,5 +1,426 @@
 [
 {
+"titolo": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+"link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-28T19:59:35+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "University of Arizona delays classes after cyberattack",
+"link": "https://therecord.media/arizona-cyberattack-university-ai",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-28T19:15:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [
+"istruzione"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Cyberattack disrupts access to hundreds of scientific journals",
+"link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-28T18:59:00+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+"link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-28T17:15:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [
+"de"
+],
+"tecnologie": []
+},
+{
+"titolo": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+"link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-28T17:00:39+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"breach",
+"ai"
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": [
+"apple"
+]
+},
+{
+"titolo": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+"link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-28T16:45:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+"link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-28T16:27:40+00:00",
+"cve": [],
+"interessi": [
+"identita",
+"cloud",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+"link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-28T16:09:24+00:00",
+"cve": [],
+"interessi": [
+"malware",
+"identita",
+"cloud",
+"supply",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+"link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-28T16:04:50+00:00",
+"cve": [],
+"interessi": [
+"malware",
+"supply"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"windows"
+]
+},
+{
+"titolo": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+"link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-28T15:47:05+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Mistral AI discloses breach, asks users to rotate credentials",
+"link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-28T15:45:22+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"identita",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Anthropic removes Claude app system scanner after privacy backlash",
+"link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-28T15:23:54+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"windows",
+"apple"
+]
+},
+{
+"titolo": "Mistral AI violata! A rischio codice sorgente, documenti e conversazioni degli utenti",
+"link": "https://www.redhotcyber.com/post/mistral-ai-violata-a-rischio-codice-sorgente-documenti-e-conversazioni-degli-utenti/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-28T15:07:19+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [
+"fr"
+],
+"tecnologie": []
+},
+{
+"titolo": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+"link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-28T14:45:00+00:00",
+"cve": [],
+"interessi": [
+"ransomware"
+],
+"settori": [],
+"paesi": [
+"fr"
+],
+"tecnologie": []
+},
+{
+"titolo": "Microsoft to disable Exchange Online basic auth by default in January",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-28T14:39:18+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"m365"
+]
+},
+{
+"titolo": "Un adolescente crea un mercato della droga nel Dark Web usando agenti AI",
+"link": "https://www.redhotcyber.com/post/un-adolescente-crea-un-mercato-della-droga-nel-dark-web-usando-agenti-ai/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-28T14:01:57+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+"link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+"fonte": "Dark Reading",
+"lingua": "en",
+"data": "2026-12-28T14:00:00+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Microsoft Teams now lets admins block custom file extensions",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-28T13:28:56+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"m365"
+]
+},
+{
+"titolo": "Academic publishing giant Springer Nature hit by cyberattack",
+"link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-28T12:23:41+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+"link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-28T12:15:22+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "La cyber security delle PMI alla prova degli attacchi automatizzati",
+"link": "https://www.cybersecurity360.it/nuove-minacce/la-cyber-security-delle-pmi-alla-prova-degli-attacchi-automatizzati/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-28T10:30:00+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+"link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-28T09:57:23+00:00",
+"cve": [],
+"interessi": [],
+"settori": [
+"telco"
+],
+"paesi": [
+"uk"
+],
+"tecnologie": []
+},
+{
+"titolo": "Come funzionano davvero i Prompt: cosa succede dietro le quinte quando parliamo con le AI?",
+"link": "https://www.redhotcyber.com/post/come-funzionano-davvero-i-prompt-cosa-succede-dietro-le-quinte-quando-parliamo-con-le-ai/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-28T09:52:03+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Agenti AI, il controllo umano non tiene il passo delle segnalazioni",
+"link": "https://www.cybersecurity360.it/cultura-cyber/agenti-ai-il-controllo-umano-non-tiene-il-passo-delle-segnalazioni/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-28T09:30:00+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Blackboard Breach Triggers Global Learning Platform Outage",
+"link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-28T09:04:53+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"cloud"
+],
+"settori": [
+"pa"
+],
+"paesi": [
+"eu",
+"us"
+],
+"tecnologie": []
+},
+{
+"titolo": "Dall’automobile alla rete elettrica, i rischi cyber nascosti nelle colonnine di ricarica",
+"link": "https://www.cybersecurity360.it/outlook/rischi-cyber-colonnine-ricarica/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-28T09:00:00+00:00",
+"cve": [],
+"interessi": [
+"cloud"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "TraderTraitor, la trappola nordcoreana si nascondeva dietro una falsa azienda blockchain",
+"link": "https://www.redhotcyber.com/post/tradertraitor-la-trappola-nordcoreana-si-nascondeva-dietro-una-falsa-azienda-blockchain/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-28T08:53:10+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [
+"us"
+],
+"tecnologie": []
+},
+{
+"titolo": "Affidarsi al solo SOC è un’illusione quando il problema è il debito accumulato",
+"link": "https://www.cybersecurity360.it/nuove-minacce/affidarsi-al-solo-soc-e-unillusione-quando-il-problema-e-il-debito-accumulato/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-28T08:00:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
 "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
 "fonte": "SecurityWeek",
@@ -24,6 +445,21 @@
 "cve": [],
 "interessi": [
 "vuln",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "TrojanMaxxing, basta meno di 30 dollari per nascondere una backdoor dentro un modello di IA",
+"link": "https://www.redhotcyber.com/post/trojanmaxxing-basta-meno-di-30-dollari-per-nascondere-una-backdoor-dentro-un-modello-di-ia/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-28T07:17:44+00:00",
+"cve": [],
+"interessi": [
+"malware",
 "ai"
 ],
 "settori": [],
@@ -132,6 +568,20 @@
 "tecnologie": []
 },
 {
+"titolo": "Un agente IA prende il controllo di 300 server: può davvero gestire un’intera infrastruttura senza esseri umani?",
+"link": "https://www.redhotcyber.com/post/un-agente-ia-prende-il-controllo-di-300-server-puo-davvero-gestire-unintera-infrastruttura-senza-esseri-umani/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-27T17:39:15+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "Vodafone data breach exposes banking details of some UK customers",
 "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
 "fonte": "BleepingComputer",
@@ -168,6 +618,39 @@
 "tecnologie": []
 },
 {
+"titolo": "Il colonnello non era mai esistito! Così gli agenti AI di ARTEX hanno ingannato il Ministero della Difesa USA",
+"link": "https://www.redhotcyber.com/post/il-colonnello-non-era-mai-esistito-cosi-gli-agenti-ai-di-artex-hanno-ingannato-il-ministero-della-difesa-usa/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-27T10:06:34+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [
+"pa",
+"difesa"
+],
+"paesi": [
+"us"
+],
+"tecnologie": []
+},
+{
+"titolo": "Violato il W3C! Gli hacker entrano dal validatore HTML e rubano gli hash delle password",
+"link": "https://www.redhotcyber.com/post/violato-il-w3c-gli-hacker-entrano-dal-validatore-html-e-rubano-gli-hash-delle-password/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-27T09:40:01+00:00",
+"cve": [],
+"interessi": [
+"identita"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "Wireshark 5.0.1 Released",
 "link": "https://isc.sans.edu/diary/rss/33656",
 "fonte": "SANS ISC",
@@ -180,6 +663,22 @@
 "settori": [],
 "paesi": [],
 "tecnologie": []
+},
+{
+"titolo": "SMB sotto attacco: una falla in Windows permette di manipolare i file condivisi senza un account sul server",
+"link": "https://www.redhotcyber.com/post/smb-sotto-attacco-una-falla-in-windows-permette-di-manipolare-i-file-condivisi-senza-un-account-sul-server/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-27T07:42:11+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"windows"
+]
 },
 {
 "titolo": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -210,6 +709,18 @@
 "settori": [
 "finanza"
 ],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Nasce Freenet 1.0! Dopo 25 anni di sviluppo, il nuovo Internet libero dal controllo delle Big Tech sta arrivando",
+"link": "https://www.redhotcyber.com/post/nasce-freenet-1-0-dopo-25-anni-di-sviluppo-il-nuovo-internet-libero-dal-controllo-delle-big-tech-sta-arrivando/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-26T14:34:16+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
 "paesi": [],
 "tecnologie": []
 },
@@ -2240,127 +2751,6 @@
 "data": "2026-12-18T20:11:56+00:00",
 "cve": [],
 "interessi": [],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-"link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-"fonte": "Dark Reading",
-"lingua": "en",
-"data": "2026-12-18T18:38:26+00:00",
-"cve": [],
-"interessi": [
-"vuln"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": [
-"cisco"
-]
-},
-{
-"titolo": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-"link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-"fonte": "Dark Reading",
-"lingua": "en",
-"data": "2026-12-18T15:00:00+00:00",
-"cve": [],
-"interessi": [],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-"link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-"fonte": "Dark Reading",
-"lingua": "en",
-"data": "2026-12-18T14:00:00+00:00",
-"cve": [],
-"interessi": [
-"supply"
-],
-"settori": [
-"pa"
-],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks",
-"link": "https://industrialcyber.co/threats-attacks/global-cyber-agencies-urge-cautious-adoption-of-agentic-ai-services-warn-of-privilege-and-supply-chain-risks/",
-"fonte": "Industrial Cyber",
-"lingua": "en",
-"data": "2026-12-18T09:52:54+00:00",
-"cve": [],
-"interessi": [
-"ot",
-"supply",
-"ai"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "Canada identifies AI-enabled cyber operations, foreign technology dependence, state-backed attacks as national security risks",
-"link": "https://industrialcyber.co/reports/canada-identifies-ai-enabled-cyber-operations-foreign-technology-dependence-state-backed-attacks-as-national-security-risks/",
-"fonte": "Industrial Cyber",
-"lingua": "en",
-"data": "2026-12-18T09:40:59+00:00",
-"cve": [],
-"interessi": [
-"ot",
-"ai"
-],
-"settori": [],
-"paesi": [
-"ca"
-],
-"tecnologie": []
-},
-{
-"titolo": "NIST proposes security overlays using SP 800-53 controls to address cybersecurity risks across super intelligence systems",
-"link": "https://industrialcyber.co/nist/nist-proposes-security-overlays-using-sp-800-53-controls-to-address-cybersecurity-risks-across-super-intelligence-systems/",
-"fonte": "Industrial Cyber",
-"lingua": "en",
-"data": "2026-12-18T09:37:26+00:00",
-"cve": [],
-"interessi": [
-"ot"
-],
-"settori": [],
-"paesi": [
-"us"
-],
-"tecnologie": []
-},
-{
-"titolo": "InnovAKT joins ISASecure to support industrial organizations in implementing ISA/IEC 62443 standards",
-"link": "https://industrialcyber.co/news/innovakt-joins-isasecure-to-support-industrial-organizations-in-implementing-isa-iec-62443-standards/",
-"fonte": "Industrial Cyber",
-"lingua": "en",
-"data": "2026-12-18T09:36:33+00:00",
-"cve": [],
-"interessi": [
-"ot"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "Black Kite expands post-quantum readiness capabilities with new susceptibility index and assessment framework",
-"link": "https://industrialcyber.co/news/black-kite-expands-post-quantum-readiness-capabilities-with-new-susceptibility-index-and-assessment-framework/",
-"fonte": "Industrial Cyber",
-"lingua": "en",
-"data": "2026-12-18T09:35:15+00:00",
-"cve": [],
-"interessi": [
-"ot"
-],
 "settori": [],
 "paesi": [],
 "tecnologie": []
