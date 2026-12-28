@@ -1,5 +1,137 @@
 [
 {
+"titolo": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+"link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-28T07:50:08+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [],
+"paesi": [
+"nl"
+],
+"tecnologie": []
+},
+{
+"titolo": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+"link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-28T07:27:09+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+"link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-28T05:46:55+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"f5",
+"github"
+]
+},
+{
+"titolo": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+"link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-28T05:41:08+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [
+"telco"
+],
+"paesi": [
+"ca"
+],
+"tecnologie": []
+},
+{
+"titolo": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+"link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-28T04:34:56+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"cloud",
+"ai"
+],
+"settori": [],
+"paesi": [
+"fr"
+],
+"tecnologie": [
+"github"
+]
+},
+{
+"titolo": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+"link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-28T04:16:20+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"apache"
+]
+},
+{
+"titolo": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+"link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-28T03:49:24+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+"link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-28T03:04:29+00:00",
+"cve": [
+"CVE-2026-160591"
+],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "Vodafone data breach exposes banking details of some UK customers",
 "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
 "fonte": "BleepingComputer",
@@ -2229,18 +2361,6 @@
 "interessi": [
 "ot"
 ],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
-"link": "https://isc.sans.edu/diary/rss/33640",
-"fonte": "SANS ISC",
-"lingua": "en",
-"data": "2026-12-18T03:05:10+00:00",
-"cve": [],
-"interessi": [],
 "settori": [],
 "paesi": [],
 "tecnologie": []
