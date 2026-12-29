@@ -1,5 +1,393 @@
 [
 {
+"titolo": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+"link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-29T17:58:28+00:00",
+"cve": [],
+"interessi": [
+"cloud",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"gcp"
+]
+},
+{
+"titolo": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+"link": "https://therecord.media/starlink-hack-vienna-students",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-29T16:45:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [
+"spazio",
+"istruzione"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Wyoming declares state of emergency after flood of cyberattacks",
+"link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-29T16:32:43+00:00",
+"cve": [],
+"interessi": [],
+"settori": [
+"pa"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+"link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T16:11:48+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"breach",
+"identita",
+"cloud",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+"link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T16:11:45+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"apple",
+"android"
+]
+},
+{
+"titolo": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+"link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T16:07:53+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [
+"de"
+],
+"tecnologie": []
+},
+{
+"titolo": "Testing environment for two AI models penetrated by attacker, Google says",
+"link": "https://therecord.media/google-gemini-cyberattack-ai",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-29T15:45:00+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"identita",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Phishing SPID, la falsa riattivazione punta al conto corrente",
+"link": "https://www.cybersecurity360.it/nuove-minacce/phishing-spid-la-falsa-riattivazione-punta-al-conto-corrente/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-29T15:24:32+00:00",
+"cve": [],
+"interessi": [
+"identita"
+],
+"settori": [],
+"paesi": [
+"it"
+],
+"tecnologie": []
+},
+{
+"titolo": "Google confirms hackers stole Gemini 4 AI model code in breach",
+"link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-29T15:00:16+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"cloud",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Hidden Claude Code data collector used on less than 10% of users",
+"link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-29T14:43:10+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+"link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+"fonte": "Dark Reading",
+"lingua": "en",
+"data": "2026-12-29T14:30:00+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+"link": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+"fonte": "Dark Reading",
+"lingua": "en",
+"data": "2026-12-29T14:00:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Citrix says breach exposed customers’ device management credentials",
+"link": "https://therecord.media/citrix-cyberattack-breach-cloud",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-29T13:30:00+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"identita",
+"cloud"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"citrix"
+]
+},
+{
+"titolo": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+"link": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-29T13:27:00+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [
+"sanita"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "CISO Conversations: James Blake, CISO of CISOs",
+"link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-29T13:02:30+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [
+"uk"
+],
+"tecnologie": []
+},
+{
+"titolo": "Red Hat Investigating Ansible Galaxy Hack",
+"link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-29T13:00:19+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"identita"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"redhat",
+"github"
+]
+},
+{
+"titolo": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+"link": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-29T13:00:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [
+"ru",
+"ua"
+],
+"tecnologie": []
+},
+{
+"titolo": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+"link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T12:46:39+00:00",
+"cve": [
+"CVE-2026-157642"
+],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"linux"
+]
+},
+{
+"titolo": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+"link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T12:31:15+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"github"
+]
+},
+{
+"titolo": "Red Hat takes Ansible Galaxy offline following security breach",
+"link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-29T12:28:42+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"redhat"
+]
+},
+{
+"titolo": "A Defensive Framework to Mitigate Agentic Attacks",
+"link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T12:15:11+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+"link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T12:03:05+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [
+"us"
+],
+"tecnologie": [
+"sonicwall"
+]
+},
+{
+"titolo": "Attacco a CSE, che cosa si sa del blocco su milioni di conti correnti",
+"link": "https://www.cybersecurity360.it/nuove-minacce/attacco-a-cse-che-cosa-si-sa-del-blocco-su-milioni-di-conti-correnti/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-29T11:51:13+00:00",
+"cve": [],
+"interessi": [],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary]",
+"link": "https://isc.sans.edu/diary/rss/33658",
+"fonte": "SANS ISC",
+"lingua": "en",
+"data": "2026-12-29T11:22:43+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità",
+"link": "https://www.cybersecurity360.it/nuove-minacce/effetto-spettatore-nei-soc-quando-la-responsabilita-condivisa-diventa-una-vulnerabilita/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-29T11:21:12+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "Microsoft Defender fails to block malicious sites on iPhones",
 "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
 "fonte": "BleepingComputer",
