@@ -1,5 +1,37 @@
 [
 {
+"titolo": "Japan suspends some online services after My Number Portal breach",
+"link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-28T22:51:08+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [
+"pa"
+],
+"paesi": [
+"jp"
+],
+"tecnologie": []
+},
+{
+"titolo": "Blackboard confirms security breach behind global LMS outage",
+"link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-28T21:37:41+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
 "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
 "fonte": "BleepingComputer",
@@ -232,6 +264,20 @@
 "tecnologie": [
 "m365"
 ]
+},
+{
+"titolo": "A Tour of Hacktivism in the United States",
+"link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+"fonte": "Dark Reading",
+"lingua": "en",
+"data": "2026-12-28T14:30:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [
+"us"
+],
+"tecnologie": []
 },
 {
 "titolo": "Un adolescente crea un mercato della droga nel Dark Web usando agenti AI",
@@ -2717,38 +2763,6 @@
 "fonte": "SANS ISC",
 "lingua": "en",
 "data": "2026-12-21T02:05:17+00:00",
-"cve": [],
-"interessi": [],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-"link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-"fonte": "Dark Reading",
-"lingua": "en",
-"data": "2026-12-18T21:36:22+00:00",
-"cve": [],
-"interessi": [
-"ot",
-"ai"
-],
-"settori": [
-"pa",
-"energia"
-],
-"paesi": [
-"pl"
-],
-"tecnologie": []
-},
-{
-"titolo": "How CISOs Are Compressing Post-Quantum Migration Plans",
-"link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-"fonte": "Dark Reading",
-"lingua": "en",
-"data": "2026-12-18T20:11:56+00:00",
 "cve": [],
 "interessi": [],
 "settori": [],
