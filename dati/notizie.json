@@ -1,5 +1,298 @@
 [
 {
+"titolo": "Microsoft Defender fails to block malicious sites on iPhones",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-29T10:56:50+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"apple"
+]
+},
+{
+"titolo": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+"link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-29T10:50:00+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"breach",
+"cloud"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"citrix",
+"apache"
+]
+},
+{
+"titolo": "AI in azienda: il rischio cambia anche quando la licenza resta la stessa",
+"link": "https://www.cybersecurity360.it/cultura-cyber/ai-in-azienda-il-rischio-cambia-anche-quando-la-licenza-resta-la-stessa/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-29T10:41:36+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "VPN per navigare in sicurezza: Proton VPN protegge fino a 10 dispositivi e offre oltre 20.000 server in 140 Paesi",
+"link": "https://www.cybersecurity360.it/cultura-cyber/vpn-navigare-sicurezza-proton-protezione-dispositivi/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-29T10:34:22+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+"link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-29T10:25:43+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Quali competenze servono oggi al CISO: tecnica o strategia di business?",
+"link": "https://www.cybersecurity360.it/cultura-cyber/quali-competenze-servono-oggi-al-ciso-tecnica-o-strategia-di-business/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-29T09:33:43+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "CISA confirms SonicWall auth bypass now exploited in attacks",
+"link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-29T09:16:32+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [
+"pa"
+],
+"paesi": [
+"us"
+],
+"tecnologie": [
+"sonicwall"
+]
+},
+{
+"titolo": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+"link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-29T08:42:00+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+"link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-29T08:22:46+00:00",
+"cve": [],
+"interessi": [
+"ransomware",
+"ot"
+],
+"settori": [],
+"paesi": [
+"de"
+],
+"tecnologie": []
+},
+{
+"titolo": "Citrix discloses breach, urges customers to rotate credentials",
+"link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-29T08:14:58+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"identita",
+"cloud"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"citrix"
+]
+},
+{
+"titolo": "DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle",
+"link": "https://www.cybersecurity360.it/legal/privacy-dati-personali/dpia-lia-e-fria-quando-servono-in-quale-ordine-e-come-coordinarle/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-29T08:00:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T07:50:25+00:00",
+"cve": [
+"CVE-2026-81735"
+],
+"interessi": [
+"vuln",
+"supply",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+"link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T04:18:04+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+"link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T04:07:44+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"linux",
+"android"
+]
+},
+{
+"titolo": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+"link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T03:48:40+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"identita",
+"cloud"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"citrix"
+]
+},
+{
+"titolo": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+"link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T03:36:54+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+"link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T03:18:00+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+"link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T03:17:05+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"identita"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"github"
+]
+},
+{
+"titolo": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+"link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-29T03:01:25+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "Japan suspends some online services after My Number Portal breach",
 "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
 "fonte": "BleepingComputer",
@@ -88,7 +381,7 @@
 "tecnologie": []
 },
 {
-"titolo": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+"titolo": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
 "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
 "fonte": "The Hacker News",
 "lingua": "en",
@@ -130,7 +423,6 @@
 "cve": [],
 "interessi": [
 "identita",
-"cloud",
 "ai"
 ],
 "settori": [],
