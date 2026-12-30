@@ -1,5 +1,132 @@
 [
 {
+"titolo": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+"link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-30T22:00:00+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+"link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-30T20:52:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Rhode Island cancels New Year court dates after cyberattack",
+"link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-30T19:55:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Fine anno da brividi per la finanza italiana: tre fronti di rischio cyber",
+"link": "https://www.cybersecurity360.it/nuove-minacce/fine-anno-da-brividi-per-la-finanza-italiana-tre-fronti-di-rischio-cyber/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-30T19:02:40+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [
+"finanza"
+],
+"paesi": [
+"it"
+],
+"tecnologie": []
+},
+{
+"titolo": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+"link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-30T18:30:00+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [],
+"paesi": [
+"sg"
+],
+"tecnologie": []
+},
+{
+"titolo": "Attacchi cyber in Italia aumentati dieci volte in un anno",
+"link": "https://www.cybersecurity360.it/nuove-minacce/attacchi-cyber-in-italia-aumentati-dieci-volte-in-un-anno/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-30T18:23:08+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"ai",
+"compliance"
+],
+"settori": [
+"pa",
+"finanza",
+"energia"
+],
+"paesi": [
+"it"
+],
+"tecnologie": []
+},
+{
+"titolo": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+"link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-30T17:34:33+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"sonicwall"
+]
+},
+{
+"titolo": "Princess Cruises phishing emails use real customer booking data",
+"link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-30T16:31:42+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"identita"
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "People Remember how you Make them Feel",
 "link": "https://isc.sans.edu/diary/rss/33662",
 "fonte": "SANS ISC",
