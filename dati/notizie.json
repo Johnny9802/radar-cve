@@ -1,5 +1,86 @@
 [
 {
+"titolo": "Happy 17th Birthday to KrebsOnSecurity.com",
+"link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+"fonte": "Krebs on Security",
+"lingua": "en",
+"data": "2026-12-29T23:17:21+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+"link": "https://therecord.media/wyoming-state-government-cyberattacks",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-29T21:19:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "PaperCut patches seven flaws exploited in zero-day attacks",
+"link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-29T20:36:45+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Codice di Gemini 4 Carbon copiato: che cosa rivelano le carte di Google",
+"link": "https://www.cybersecurity360.it/nuove-minacce/codice-di-gemini-4-carbon-copiato-che-cosa-rivelano-le-carte-di-google/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-29T20:32:46+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+"link": "https://therecord.media/playstation-privacy-policy-ai",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-29T19:45:00+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-29T19:17:32+00:00",
+"cve": [
+"CVE-2026-81735"
+],
+"interessi": [
+"vuln",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "Google Working to Identify Hacker Who Stole Gemini AI Code",
 "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
 "fonte": "SecurityWeek",
