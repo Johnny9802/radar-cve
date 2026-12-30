@@ -1,5 +1,69 @@
 [
 {
+"titolo": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+"link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-30T07:23:20+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+"link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-30T05:18:45+00:00",
+"cve": [
+"CVE-2020-15175"
+],
+"interessi": [
+"vuln",
+"breach"
+],
+"settori": [],
+"paesi": [
+"us"
+],
+"tecnologie": []
+},
+{
+"titolo": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+"link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-30T02:38:42+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"identita"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"apache"
+]
+},
+{
+"titolo": "Why One-Size-Fits-All AI Governance Fails in APAC",
+"link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+"fonte": "Dark Reading",
+"lingua": "en",
+"data": "2026-12-30T02:00:00+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "Happy 17th Birthday to KrebsOnSecurity.com",
 "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
 "fonte": "Krebs on Security",
