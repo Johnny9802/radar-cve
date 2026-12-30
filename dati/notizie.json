@@ -1,5 +1,341 @@
 [
 {
+"titolo": "People Remember how you Make them Feel",
+"link": "https://isc.sans.edu/diary/rss/33662",
+"fonte": "SANS ISC",
+"lingua": "en",
+"data": "2026-12-30T15:45:03+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+"link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-30T15:26:18+00:00",
+"cve": [],
+"interessi": [
+"malware",
+"cloud"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+"link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-30T15:18:58+00:00",
+"cve": [
+"CVE-2026-19490"
+],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"citrix"
+]
+},
+{
+"titolo": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+"link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-30T15:07:26+00:00",
+"cve": [
+"CVE-2026-162355"
+],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "NIS2 e supply chain: il framework per valutare i fornitori critici",
+"link": "https://www.cybersecurity360.it/legal/nis2-e-supply-chain-il-framework-per-valutare-i-fornitori-critici/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-30T14:38:49+00:00",
+"cve": [],
+"interessi": [
+"supply",
+"compliance"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+"link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+"fonte": "Dark Reading",
+"lingua": "en",
+"data": "2026-12-30T14:00:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Worm basati sull’AI: le potenzialità e i tempi per prepararsi all’ultima minaccia",
+"link": "https://www.cybersecurity360.it/nuove-minacce/worm-basati-sullai-le-potenzialita-e-i-tempi-per-prepararsi-allultima-minaccia/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-30T14:00:00+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Apache Software Foundation discloses breach, resets credentials",
+"link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-30T13:58:29+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"identita"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"apache"
+]
+},
+{
+"titolo": "Slovakia confirms cyberattack on government systems",
+"link": "https://therecord.media/slovakia-cyberattack-government-office",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-30T13:15:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [
+"pa"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Webinar: Why protecting passwords is no longer enough",
+"link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-30T13:10:18+00:00",
+"cve": [],
+"interessi": [
+"identita"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+"link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-30T13:00:00+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "26-year-old Linux glibc flaw gives hackers root on most distros",
+"link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-30T12:51:52+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"linux"
+]
+},
+{
+"titolo": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+"link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-30T11:42:48+00:00",
+"cve": [],
+"interessi": [
+"malware",
+"identita",
+"ai"
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": [
+"apple",
+"chrome"
+]
+},
+{
+"titolo": "Compliance GDPR e business: non percorsi paralleli, ma convergenti",
+"link": "https://www.cybersecurity360.it/legal/compliance-gdpr-e-business-non-percorsi-paralleli-ma-convergenti/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-30T10:12:12+00:00",
+"cve": [],
+"interessi": [
+"compliance"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Il CISO e i primi 5 secondi davanti al Cda: dalla competenza tecnica alla leadership strategica",
+"link": "https://www.cybersecurity360.it/nuove-minacce/il-ciso-e-i-primi-5-secondi-davanti-al-cda-dalla-competenza-tecnica-alla-leadership-strategica/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-30T09:51:06+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Coinbase says Christmas Day hack didn't affect customer funds",
+"link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-30T09:16:32+00:00",
+"cve": [],
+"interessi": [],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Oscar Health Data Breaches Impact 8.1 Million People",
+"link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-30T09:06:43+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+"link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-30T09:03:21+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+"link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+"fonte": "SecurityWeek",
+"lingua": "en",
+"data": "2026-12-30T08:22:42+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"supply",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+"link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-30T08:14:11+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"linux"
+]
+},
+{
+"titolo": "Cyber security in Europa: cosa cambia tra CSA, RED e CRA",
+"link": "https://www.cybersecurity360.it/legal/cyber-security-in-europa-cosa-cambia-tra-csa-red-e-cra/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-30T08:00:00+00:00",
+"cve": [],
+"interessi": [
+"compliance"
+],
+"settori": [],
+"paesi": [
+"eu"
+],
+"tecnologie": []
+},
+{
+"titolo": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+"link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-30T07:57:59+00:00",
+"cve": [],
+"interessi": [
+"malware",
+"identita"
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "ezTaxReturn Data Breach Impacts 2.6 Million People",
 "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
 "fonte": "SecurityWeek",
