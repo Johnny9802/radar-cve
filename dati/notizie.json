@@ -1,5 +1,185 @@
 [
 {
+"titolo": "Anthropic confirms failed cyberattacks amid Google AI breach",
+"link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-31T16:14:11+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+"link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-31T15:49:47+00:00",
+"cve": [],
+"interessi": [
+"ransomware",
+"breach"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+"link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-31T15:17:26+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"breach"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Zoho confirms data breach after hackers compromise employee accounts",
+"link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-31T14:45:30+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+"link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-31T14:37:00+00:00",
+"cve": [],
+"interessi": [
+"ransomware",
+"breach"
+],
+"settori": [],
+"paesi": [
+"it"
+],
+"tecnologie": []
+},
+{
+"titolo": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+"link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+"fonte": "Dark Reading",
+"lingua": "en",
+"data": "2026-12-31T14:30:54+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+"link": "https://therecord.media/france-cyberattacks-website-offline",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-31T14:15:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [
+"pa"
+],
+"paesi": [
+"fr"
+],
+"tecnologie": []
+},
+{
+"titolo": "The Good News: Cybersecurity's Bright Spots in 2026",
+"link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+"fonte": "Dark Reading",
+"lingua": "en",
+"data": "2026-12-31T14:00:00+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+"link": "https://therecord.media/spain-football-rfef-cyberattack",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-31T13:15:00+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [
+"es"
+],
+"tecnologie": []
+},
+{
+"titolo": "Crittografia post-quantistica, il Nist accorcia i tempi per le imprese",
+"link": "https://www.cybersecurity360.it/quantum-computing/crittografia-post-quantistica-il-nist-accorcia-i-tempi-per-le-imprese/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2026-12-31T12:42:41+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [
+"it",
+"us"
+],
+"tecnologie": []
+},
+{
+"titolo": "SANS Wouldn't Fire Me, So I Fired Myself",
+"link": "https://isc.sans.edu/diary/rss/33664",
+"fonte": "SANS ISC",
+"lingua": "en",
+"data": "2026-12-31T12:39:55+00:00",
+"cve": [],
+"interessi": [],
+"settori": [
+"istruzione"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+"link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-31T11:54:01+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"github"
+]
+},
+{
 "titolo": "Attacco ad Alpitour, il falso hotel conosce i dettagli della vacanza",
 "link": "https://www.cybersecurity360.it/nuove-minacce/attacco-ad-alpitour-il-falso-hotel-conosce-i-dettagli-della-vacanza/",
 "fonte": "Cybersecurity360",
@@ -9,6 +189,25 @@
 "interessi": [],
 "settori": [],
 "paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "European banks shut off online services as cyberattacks surge",
+"link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+"fonte": "The Record",
+"lingua": "en",
+"data": "2026-12-31T11:00:00+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"ai"
+],
+"settori": [
+"finanza"
+],
+"paesi": [
+"eu"
+],
 "tecnologie": []
 },
 {
@@ -240,25 +439,6 @@
 "settori": [],
 "paesi": [
 "ru"
-],
-"tecnologie": []
-},
-{
-"titolo": "European banks shut off online services as cyberattacks surge",
-"link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-"fonte": "The Record",
-"lingua": "en",
-"data": "2026-12-31T00:00:00+00:00",
-"cve": [],
-"interessi": [
-"breach",
-"ai"
-],
-"settori": [
-"finanza"
-],
-"paesi": [
-"eu"
 ],
 "tecnologie": []
 },
@@ -4057,213 +4237,5 @@
 ],
 "paesi": [],
 "tecnologie": []
-},
-{
-"titolo": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-"link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-21T18:53:31+00:00",
-"cve": [],
-"interessi": [
-"identita",
-"cloud"
-],
-"settori": [],
-"paesi": [
-"uk"
-],
-"tecnologie": [
-"m365",
-"ivanti"
-]
-},
-{
-"titolo": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-"link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-21T18:33:29+00:00",
-"cve": [],
-"interessi": [],
-"settori": [],
-"paesi": [
-"nl"
-],
-"tecnologie": []
-},
-{
-"titolo": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-"link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-21T18:09:44+00:00",
-"cve": [],
-"interessi": [
-"vuln"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": [
-"android"
-]
-},
-{
-"titolo": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-"link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-21T17:56:57+00:00",
-"cve": [],
-"interessi": [
-"malware",
-"identita"
-],
-"settori": [],
-"paesi": [
-"ru"
-],
-"tecnologie": []
-},
-{
-"titolo": "How SelectQuote Turned Compliance Into Better Access Control",
-"link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-"fonte": "Dark Reading",
-"lingua": "en",
-"data": "2026-12-21T15:27:39+00:00",
-"cve": [],
-"interessi": [
-"compliance"
-],
-"settori": [
-"finanza"
-],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-"link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-21T15:10:41+00:00",
-"cve": [],
-"interessi": [
-"malware",
-"breach",
-"cloud",
-"ai"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": [
-"m365"
-]
-},
-{
-"titolo": "America's Cybersecurity Wake-Up Call",
-"link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-"fonte": "Dark Reading",
-"lingua": "en",
-"data": "2026-12-21T14:00:24+00:00",
-"cve": [],
-"interessi": [],
-"settori": [],
-"paesi": [
-"us"
-],
-"tecnologie": []
-},
-{
-"titolo": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-"link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-21T12:29:54+00:00",
-"cve": [],
-"interessi": [
-"malware",
-"supply",
-"ai"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": [
-"windows"
-]
-},
-{
-"titolo": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-"link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-21T12:21:36+00:00",
-"cve": [],
-"interessi": [],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary]",
-"link": "https://isc.sans.edu/diary/rss/33644",
-"fonte": "SANS ISC",
-"lingua": "en",
-"data": "2026-12-21T12:07:47+00:00",
-"cve": [],
-"interessi": [],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-"link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-"fonte": "Dark Reading",
-"lingua": "en",
-"data": "2026-12-21T11:30:35+00:00",
-"cve": [],
-"interessi": [
-"identita",
-"ai"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-"link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-21T11:30:25+00:00",
-"cve": [],
-"interessi": [
-"malware"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": [
-"apple",
-"android"
-]
-},
-{
-"titolo": "Your Post-Quantum Migration Needs Five Deadlines",
-"link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-21T11:30:00+00:00",
-"cve": [],
-"interessi": [
-"ai"
-],
-"settori": [],
-"paesi": [
-"us"
-],
-"tecnologie": [
-"chrome"
-]
 }
 ]
