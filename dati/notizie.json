@@ -1,5 +1,72 @@
 [
 {
+"titolo": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+"link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-31T02:17:50+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [
+"us"
+],
+"tecnologie": []
+},
+{
+"titolo": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+"link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-31T01:18:44+00:00",
+"cve": [],
+"interessi": [
+"breach",
+"identita"
+],
+"settori": [
+"finanza"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+"link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2026-12-31T01:14:13+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [
+"ru"
+],
+"tecnologie": []
+},
+{
+"titolo": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+"link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-30T22:47:28+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [
+"pa"
+],
+"paesi": [
+"us"
+],
+"tecnologie": []
+},
+{
 "titolo": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
 "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
 "fonte": "The Record",
@@ -4041,18 +4108,6 @@
 "ot",
 "ai"
 ],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-"link": "https://isc.sans.edu/diary/rss/33642",
-"fonte": "SANS ISC",
-"lingua": "en",
-"data": "2026-12-21T02:05:17+00:00",
-"cve": [],
-"interessi": [],
 "settori": [],
 "paesi": [],
 "tecnologie": []
