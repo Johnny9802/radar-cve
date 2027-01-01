@@ -1,5 +1,89 @@
 [
 {
+"titolo": "Cloud storage a vita Internxt: prezzi, spazio e funzioni dei piani disponibili",
+"link": "https://www.cybersecurity360.it/cultura-cyber/cloud-storage-a-vita-internxt-prezzi-piani/",
+"fonte": "Cybersecurity360",
+"lingua": "it",
+"data": "2027-01-01T07:18:00+00:00",
+"cve": [],
+"interessi": [
+"cloud"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+"link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2027-01-01T07:02:29+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"breach",
+"identita"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"azure"
+]
+},
+{
+"titolo": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+"link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2027-01-01T06:54:38+00:00",
+"cve": [],
+"interessi": [
+"breach"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+"link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2027-01-01T05:47:13+00:00",
+"cve": [
+"CVE-2026-160777"
+],
+"interessi": [
+"vuln"
+],
+"settori": [
+"pa"
+],
+"paesi": [
+"us"
+],
+"tecnologie": []
+},
+{
+"titolo": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+"link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2027-01-01T02:03:26+00:00",
+"cve": [],
+"interessi": [
+"ransomware",
+"breach",
+"ai"
+],
+"settori": [],
+"paesi": [
+"us"
+],
+"tecnologie": []
+},
+{
 "titolo": "Virginia declares state of emergency over escalating AI cyberattacks",
 "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
 "fonte": "BleepingComputer",
@@ -4096,99 +4180,6 @@
 "interessi": [
 "vuln"
 ],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-"link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-22T07:33:08+00:00",
-"cve": [],
-"interessi": [
-"ransomware"
-],
-"settori": [],
-"paesi": [
-"us",
-"fr"
-],
-"tecnologie": []
-},
-{
-"titolo": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?",
-"link": "https://isc.sans.edu/diary/rss/33648",
-"fonte": "SANS ISC",
-"lingua": "en",
-"data": "2026-12-22T06:48:16+00:00",
-"cve": [],
-"interessi": [
-"cloud"
-],
-"settori": [],
-"paesi": [
-"be"
-],
-"tecnologie": []
-},
-{
-"titolo": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-"link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-22T02:39:40+00:00",
-"cve": [
-"CVE-2026-145459"
-],
-"interessi": [
-"vuln"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": [
-"apple"
-]
-},
-{
-"titolo": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-"link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-22T02:28:11+00:00",
-"cve": [],
-"interessi": [
-"identita",
-"ai"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": [
-"azure",
-"ivanti"
-]
-},
-{
-"titolo": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-"link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-22T02:26:28+00:00",
-"cve": [],
-"interessi": [],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-"link": "https://isc.sans.edu/diary/rss/33646",
-"fonte": "SANS ISC",
-"lingua": "en",
-"data": "2026-12-22T02:00:02+00:00",
-"cve": [],
-"interessi": [],
 "settori": [],
 "paesi": [],
 "tecnologie": []
