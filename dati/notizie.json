@@ -1,5 +1,134 @@
 [
 {
+"titolo": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+"link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2027-01-01T13:31:39+00:00",
+"cve": [],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"apple"
+]
+},
+{
+"titolo": "Another site impersonating a legitimate software company to distribute malware",
+"link": "https://isc.sans.edu/diary/rss/33666",
+"fonte": "SANS ISC",
+"lingua": "en",
+"data": "2027-01-01T13:20:57+00:00",
+"cve": [],
+"interessi": [
+"malware"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Per contrabbandare i chip NVIDIA in Cina sarebbe stato progettato un incendio in un data center",
+"link": "https://www.redhotcyber.com/post/per-contrabbandare-i-chip-nvidia-in-cina-sarebbe-stato-progettato-un-incendio-in-un-data-center/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2027-01-01T12:07:46+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [
+"cn"
+],
+"tecnologie": []
+},
+{
+"titolo": "Non vuole lavorare per noi, vuole conquistarci! Ecco NORA: il robot che sorride e balla",
+"link": "https://www.redhotcyber.com/post/non-vuole-lavorare-per-noi-vuole-conquistarci-ecco-nora-il-robot-che-sorride-e-balla/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2027-01-01T11:34:17+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+"link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2027-01-01T11:30:00+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+"link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2027-01-01T11:20:28+00:00",
+"cve": [],
+"interessi": [
+"vuln",
+"identita",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+"link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2027-01-01T10:32:44+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Spoofing GPS e navigazione magnetica. Perché vorrei provare l’altro Cessna",
+"link": "https://www.redhotcyber.com/post/spoofing-gps-e-navigazione-magnetica-perche-vorrei-provare-laltro-cessna/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2027-01-01T08:21:37+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Cina, l’IA conquista 711 milioni di persone: ormai la usa più della metà della popolazione",
+"link": "https://www.redhotcyber.com/post/cina-lia-conquista-711-milioni-di-persone-ormai-la-usa-piu-della-meta-della-popolazione/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2027-01-01T07:53:45+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [
+"cn"
+],
+"tecnologie": []
+},
+{
 "titolo": "Cloud storage a vita Internxt: prezzi, spazio e funzioni dei piani disponibili",
 "link": "https://www.cybersecurity360.it/cultura-cyber/cloud-storage-a-vita-internxt-prezzi-piani/",
 "fonte": "Cybersecurity360",
@@ -108,6 +237,20 @@
 "cve": [],
 "interessi": [
 "breach",
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Anthropic sotto attacco hacker: Amodei “alle volte è questione di fortuna”",
+"link": "https://www.redhotcyber.com/post/anthropic-sotto-attacco-hacker-amodei-alle-volte-e-questione-di-fortuna/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-31T16:07:56+00:00",
+"cve": [],
+"interessi": [
 "ai"
 ],
 "settori": [],
@@ -278,6 +421,18 @@
 "tecnologie": [
 "github"
 ]
+},
+{
+"titolo": "Internet potrebbe fermarsi! Basta una piccola risorsa per mettere in crisi la sicurezza del routing mondiale",
+"link": "https://www.redhotcyber.com/post/internet-potrebbe-fermarsi-basta-una-piccola-risorsa-per-mettere-in-crisi-la-sicurezza-del-routing-mondiale/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-31T11:43:19+00:00",
+"cve": [],
+"interessi": [],
+"settori": [],
+"paesi": [],
+"tecnologie": []
 },
 {
 "titolo": "Attacco ad Alpitour, il falso hotel conosce i dettagli della vacanza",
@@ -494,6 +649,50 @@
 "tecnologie": []
 },
 {
+"titolo": "L’IA sta falsificando la scienza: 128.000 citazioni inventate finiscono negli articoli scientifici",
+"link": "https://www.redhotcyber.com/post/lia-sta-falsificando-la-scienza-128-000-citazioni-inventate-finiscono-negli-articoli-scientifici/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-31T05:16:46+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "Hackerato il Parlamento francese! Sui siti istituzionali compare la firma di 0xRuby",
+"link": "https://www.redhotcyber.com/post/hackerato-il-parlamento-francese-sui-siti-istituzionali-compare-la-firma-di-0xruby/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-31T05:10:13+00:00",
+"cve": [],
+"interessi": [],
+"settori": [
+"pa"
+],
+"paesi": [
+"fr"
+],
+"tecnologie": []
+},
+{
+"titolo": "L’intelligenza artificiale aumenta la produttività, ma rischia di far lavorare tutti molto di più",
+"link": "https://www.redhotcyber.com/post/lintelligenza-artificiale-aumenta-la-produttivita-ma-rischia-di-far-lavorare-tutti-molto-di-piu/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-31T05:03:19+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
 "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
 "fonte": "The Hacker News",
@@ -684,6 +883,20 @@
 "settori": [
 "finanza"
 ],
+"paesi": [],
+"tecnologie": []
+},
+{
+"titolo": "L’intelligenza artificiale sta mettendo in crisi i matematici: «La nostra professione potrebbe scomparire»",
+"link": "https://www.redhotcyber.com/post/lintelligenza-artificiale-sta-mettendo-in-crisi-i-matematici-la-nostra-professione-potrebbe-scomparire/",
+"fonte": "Red Hot Cyber",
+"lingua": "it",
+"data": "2026-12-30T16:26:19+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [],
 "paesi": [],
 "tecnologie": []
 },
@@ -4100,85 +4313,6 @@
 "vuln",
 "breach",
 "identita"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-"link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-22T17:31:20+00:00",
-"cve": [],
-"interessi": [
-"identita",
-"cloud"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": [
-"m365",
-"adobe"
-]
-},
-{
-"titolo": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-"link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-22T14:53:38+00:00",
-"cve": [],
-"interessi": [
-"malware",
-"identita",
-"cloud",
-"supply",
-"ai"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-"link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-22T12:01:04+00:00",
-"cve": [],
-"interessi": [
-"ai"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-"link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-22T12:00:00+00:00",
-"cve": [],
-"interessi": [
-"vuln",
-"ai"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-"link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-"fonte": "The Hacker News",
-"lingua": "en",
-"data": "2026-12-22T08:51:20+00:00",
-"cve": [],
-"interessi": [
-"vuln"
 ],
 "settori": [],
 "paesi": [],
