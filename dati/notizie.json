@@ -1,5 +1,21 @@
 [
 {
+"titolo": "Virginia declares state of emergency over escalating AI cyberattacks",
+"link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+"fonte": "BleepingComputer",
+"lingua": "en",
+"data": "2026-12-31T20:56:54+00:00",
+"cve": [],
+"interessi": [
+"ai"
+],
+"settori": [
+"pa"
+],
+"paesi": [],
+"tecnologie": []
+},
+{
 "titolo": "Anthropic confirms failed cyberattacks amid Google AI breach",
 "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
 "fonte": "BleepingComputer",
@@ -4174,67 +4190,6 @@
 "cve": [],
 "interessi": [],
 "settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-"link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-"fonte": "Dark Reading",
-"lingua": "en",
-"data": "2026-12-21T23:18:38+00:00",
-"cve": [],
-"interessi": [
-"ai"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-"link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-"fonte": "Krebs on Security",
-"lingua": "en",
-"data": "2026-12-21T23:05:56+00:00",
-"cve": [],
-"interessi": [
-"ransomware"
-],
-"settori": [],
-"paesi": [
-"fr",
-"nl"
-],
-"tecnologie": []
-},
-{
-"titolo": "1Password Breach Illustrates the Dangers of Fake Interviews",
-"link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-"fonte": "Dark Reading",
-"lingua": "en",
-"data": "2026-12-21T21:48:37+00:00",
-"cve": [],
-"interessi": [
-"breach"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-"link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-"fonte": "Dark Reading",
-"lingua": "en",
-"data": "2026-12-21T19:31:58+00:00",
-"cve": [],
-"interessi": [
-"malware"
-],
-"settori": [
-"finanza"
-],
 "paesi": [],
 "tecnologie": []
 }
