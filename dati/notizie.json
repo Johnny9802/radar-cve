@@ -1,5 +1,23 @@
 [
 {
+"titolo": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+"link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+"fonte": "The Hacker News",
+"lingua": "en",
+"data": "2027-01-02T01:52:58+00:00",
+"cve": [
+"CVE-2026-132519"
+],
+"interessi": [
+"vuln"
+],
+"settori": [],
+"paesi": [],
+"tecnologie": [
+"apple"
+]
+},
+{
 "titolo": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
 "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
 "fonte": "BleepingComputer",
@@ -4228,32 +4246,6 @@
 "eu",
 "cn"
 ],
-"tecnologie": []
-},
-{
-"titolo": "Quando l’intelligenza artificiale inventa le prove: il rischio che può cambiare il destino di un processo",
-"link": "https://www.redhotcyber.com/post/quando-lintelligenza-artificiale-inventa-le-prove-il-rischio-che-puo-cambiare-il-destino-di-un-processo/",
-"fonte": "Red Hot Cyber",
-"lingua": "it",
-"data": "2026-12-23T05:58:42+00:00",
-"cve": [],
-"interessi": [
-"ai"
-],
-"settori": [],
-"paesi": [],
-"tecnologie": []
-},
-{
-"titolo": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
-"link": "https://isc.sans.edu/diary/rss/33652",
-"fonte": "SANS ISC",
-"lingua": "en",
-"data": "2026-12-23T02:00:02+00:00",
-"cve": [],
-"interessi": [],
-"settori": [],
-"paesi": [],
 "tecnologie": []
 }
 ]
